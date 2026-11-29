@@ -4,18 +4,32 @@
   "retentionDays": 7,
   "articles": [
     {
-      "id": "httpsnewsunorgenstory2026111168888",
-      "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-      "summary": "Serious funding cuts are severely weakening protection for refugee and stateless women and girls and others at risk of gender-based violence (GBV), like Mariam, who survived a decade of captivity and rape at the hands of Boko Haram militia.",
-      "url": "https://news.un.org/en/story/2026/11/1168888",
+      "id": "httpsnewsunorgenstory2026111168895",
+      "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+      "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
+      "url": "https://news.un.org/en/story/2026/11/1168895",
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "vocabulary": [
+        "dispute",
+        "request",
+        "north",
+        "project"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/30-06-23%20C24%20FALKLANDS.jpg/image560x340cropped.jpg"
+    },
+    {
+      "id": "httpsnewsunorgenstory2026111168894",
+      "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+      "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the World Health Organization (WHO) said on Friday.",
+      "url": "https://news.un.org/en/story/2026/11/1168894",
       "publishedAt": "2026-11-27T12:00:00Z",
       "vocabulary": [
-        "captivity",
-        "militia",
-        "refugee",
-        "gender"
+        "measles",
+        "foothold",
+        "beaten",
+        "fallen"
       ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/24-11-2021_UN0126512_Nigeria.jpg/image560x340cropped.jpg"
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2025-WHO-measles-02.jpg/image560x340cropped.jpg"
     },
     {
       "id": "httpsnewsunorgenstory2026111168878",
@@ -86,20 +100,6 @@
         "vulnerable"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/22-11-2026_SG-Mottley-presser.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026111168851",
-      "title": "‘We escaped with only our lives’: Fighting to give birth in war-torn Yemen",
-      "summary": "When fighting suddenly escalated around Taiz, in southwestern Yemen two months ago, midwife Anisa Fadhl had no time to pack a bag before she fled, leaving behind her home and her clinic. Both were later looted and destroyed.",
-      "url": "https://news.un.org/en/story/2026/11/1168851",
-      "publishedAt": "2026-11-21T12:00:00Z",
-      "vocabulary": [
-        "midwife",
-        "southwestern",
-        "clinic",
-        "birth"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg"
     }
   ]
 }
