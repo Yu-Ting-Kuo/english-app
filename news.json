@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026111168896",
+      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+      "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
+      "url": "https://news.un.org/en/story/2026/11/1168896",
+      "publishedAt": "2026-11-29T12:00:00Z",
+      "vocabulary": [
+        "sadness",
+        "clinic",
+        "charity",
+        "shock"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNNews-Gaza-sewage.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026111168895",
       "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
       "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
@@ -86,20 +100,6 @@
         "chief"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/30-10-2026-UNICEF-Gaza-05.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026111168856",
-      "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-      "summary": "Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and support for vulnerable nations.",
-      "url": "https://news.un.org/en/story/2026/11/1168856",
-      "publishedAt": "2026-11-22T12:00:00Z",
-      "vocabulary": [
-        "fossil",
-        "disappointment",
-        "collapse",
-        "vulnerable"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/22-11-2026_SG-Mottley-presser.jpg/image560x340cropped.jpg"
     }
   ]
 }
