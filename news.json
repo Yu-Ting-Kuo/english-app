@@ -4,18 +4,32 @@
   "retentionDays": 7,
   "articles": [
     {
-      "id": "httpsnewsunorgenstory2026111168896",
-      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-      "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
-      "url": "https://news.un.org/en/story/2026/11/1168896",
+      "id": "httpsnewsunorgenstory2026111168905",
+      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+      "summary": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court earlier this month that Myanmar had committed genocide.",
+      "url": "https://news.un.org/en/story/2026/11/1168905",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "vocabulary": [
+        "genocide",
+        "blast",
+        "deadly",
+        "chief"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-11-2024-UNICEF-Myanmar.JPG/image560x340cropped.jpg"
+    },
+    {
+      "id": "httpsnewsunorgenstory2026111168890",
+      "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+      "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
+      "url": "https://news.un.org/en/story/2026/11/1168890",
       "publishedAt": "2026-11-29T12:00:00Z",
       "vocabulary": [
-        "sadness",
-        "clinic",
-        "charity",
-        "shock"
+        "newborn",
+        "wheat",
+        "liquid",
+        "clean"
       ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNNews-Gaza-sewage.jpg/image560x340cropped.jpg"
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg"
     },
     {
       "id": "httpsnewsunorgenstory2026111168895",
@@ -86,20 +100,6 @@
         "killed"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/24-10-2023-UNICEF-Yemen-polio.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026111168862",
-      "title": "Gaza war has undone 77 years of human development, UN warns",
-      "summary": "The UN deputy chief urged renewed international support for a two-State solution to the Israel-Palestine conflict on Monday, warning that Palestinians continue to face violence, displacement and dire living conditions despite the October 2025 ceasefire in Gaza.",
-      "url": "https://news.un.org/en/story/2026/11/1168862",
-      "publishedAt": "2026-11-23T12:00:00Z",
-      "vocabulary": [
-        "displacement",
-        "ceasefire",
-        "deputy",
-        "chief"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/30-10-2026-UNICEF-Gaza-05.jpg/image560x340cropped.jpg"
     }
   ]
 }
