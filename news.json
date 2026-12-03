@@ -4,18 +4,32 @@
   "retentionDays": 7,
   "articles": [
     {
-      "id": "httpsnewsunorgenstory2026121168917",
-      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-      "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering peace effort and a humanitarian crisis that aid agencies warn is getting worse by the week. Follow…",
-      "url": "https://news.un.org/en/story/2026/12/1168917",
+      "id": "httpsnewsunorgenstory2026121168924",
+      "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+      "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injured seafarers while disruptions to shipping have left thousands stranded in conflict-affected waters and shaken the trade that carries the world’s food and energy. At a high-level open debate under the…",
+      "url": "https://news.un.org/en/story/2026/12/1168924",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "vocabulary": [
+        "crossfire",
+        "waters",
+        "conflict",
+        "debate"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/16-04-2026-Unsplash-Malaysia-tanker.jpg/image560x340cropped.jpg"
+    },
+    {
+      "id": "httpsnewsunorgenstory2026121168912",
+      "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+      "summary": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
+      "url": "https://news.un.org/en/story/2026/12/1168912",
       "publishedAt": "2026-12-02T12:00:00Z",
       "vocabulary": [
-        "truce",
-        "displacement",
-        "higher",
-        "worse"
+        "resilience",
+        "grandchildren",
+        "coastal",
+        "tackle"
       ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-02.jpg/image560x340cropped.jpg"
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/11-11-2026_UNESCO_Mexico-01.jpg/image560x340cropped.jpg"
     },
     {
       "id": "httpsnewsunorgenstory2026121168913",
@@ -86,20 +100,6 @@
         "fallen"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2025-WHO-measles-02.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026111168878",
-      "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-      "summary": "Irina* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.",
-      "url": "https://news.un.org/en/story/2026/11/1168878",
-      "publishedAt": "2026-11-26T12:00:00Z",
-      "vocabulary": [
-        "drunk",
-        "escape",
-        "apartment",
-        "crisis"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_Samarkand_Rahmdillik%204.jpg/image560x340cropped.jpg"
     }
   ]
 }
