@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121168934",
+      "title": "Gaza: Suspected meningitis cases quadruple",
+      "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+      "url": "https://news.un.org/en/story/2026/12/1168934",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "vocabulary": [
+        "meningitis",
+        "quadruple",
+        "plummet",
+        "humanitarian"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/13-08-2026-UNICEF-Gaza-04.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121168929",
       "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
       "summary": "Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.",
@@ -85,20 +99,6 @@
         "project"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/30-06-23%20C24%20FALKLANDS.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026111168894",
-      "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-      "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the World Health Organization (WHO) said on Friday.",
-      "url": "https://news.un.org/en/story/2026/11/1168894",
-      "publishedAt": "2026-11-27T12:00:00Z",
-      "vocabulary": [
-        "measles",
-        "foothold",
-        "beaten",
-        "fallen"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2025-WHO-measles-02.jpg/image560x340cropped.jpg"
     }
   ]
 }
