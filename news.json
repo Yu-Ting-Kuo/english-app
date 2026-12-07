@@ -4,6 +4,34 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121168941",
+      "title": "Deadly fighting derails Ebola response in DR Congo",
+      "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, the World Health Organization (WHO) said on Sunday.",
+      "url": "https://news.un.org/en/story/2026/12/1168941",
+      "publishedAt": "2026-12-06T12:00:00Z",
+      "vocabulary": [
+        "outbreak",
+        "overnight",
+        "virus",
+        "eastern"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/10-09-2026-WFP_DRC_Ebola_Truck_Support.jpg/image560x340cropped.jpg"
+    },
+    {
+      "id": "httpsnewsunorgenstory2026121168940",
+      "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+      "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
+      "url": "https://news.un.org/en/story/2026/12/1168940",
+      "publishedAt": "2026-12-05T12:00:00Z",
+      "vocabulary": [
+        "therapy",
+        "coverage",
+        "treatment",
+        "increased"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-indonesia-HIV.png/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121168936",
       "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
       "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
@@ -71,20 +99,6 @@
         "chief"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-11-2024-UNICEF-Myanmar.JPG/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026111168890",
-      "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-      "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
-      "url": "https://news.un.org/en/story/2026/11/1168890",
-      "publishedAt": "2026-11-29T12:00:00Z",
-      "vocabulary": [
-        "newborn",
-        "wheat",
-        "liquid",
-        "clean"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg"
     }
   ]
 }
