@@ -422,7 +422,10 @@ $('#form').addEventListener('submit', async e => {
   if (!data.word) return toast('請輸入單字');
   const id = Number($('#f-id').value);
   if (id) {
-    await saveWord({ ...words.find(w => w.id === id), ...data });
+    const old = words.find(w => w.id === id);
+    // 改過中文就不再跟著辭典更新；清空中文則恢復自動更新
+    const meaningEdited = data.meaning !== (old.meaning || '') ? !!data.meaning : !!old.meaningEdited;
+    await saveWord({ ...old, ...data, meaningEdited });
     toast('已更新'); resetForm(); show('list');
   } else {
     const dup = words.find(w => Dict.norm(w.word) === Dict.norm(data.word));
@@ -805,7 +808,8 @@ $('#import-file').onchange = async e => {
     for (const w of data.words || []) {
       if (!w.word || have.has(w.word.toLowerCase())) continue;
       await saveWord({ word: w.word, phonetic: w.phonetic || '', meaning: w.meaning || '', example: w.example || '', note: w.note || '',
-        known: !!w.known, createdAt: w.createdAt || Date.now(), practice: w.practice || {} });
+        known: !!w.known, createdAt: w.createdAt || Date.now(), practice: w.practice || {},
+        source: w.source, starredAt: w.starredAt, meaningEdited: !!w.meaningEdited, meaningOld: w.meaningOld });
       have.add(w.word.toLowerCase()); added++;
     }
     words.sort((a, b) => b.createdAt - a.createdAt);
@@ -834,7 +838,7 @@ async function init() {
   renderList();
   renderHome();
   navigator.storage?.persist?.().catch(() => {});
-  migratePos().catch(() => {});
+  migratePos().catch(() => {}).then(syncMeanings).catch(() => {});
 }
 
 // 舊版收藏存的是中文詞性（名詞、動詞），改成 noun、vt./vi. 標示

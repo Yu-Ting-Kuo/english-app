@@ -396,6 +396,35 @@ function shortMeaning(entry, apiPos = '') {
   return g ? g.m.split(/[；;]/)[0].split(/[,，]/).slice(0, 3).join('、') : '';
 }
 
+// 收藏卡的中文：跟辭典頁顯示的一樣（每個詞性取第一個詞義），沒有逐義資料才用詞典短釋義
+async function dictMeaning(key, entry) {
+  const list = await Dict.senses(key);
+  const first = new Map();
+  for (const s of list || []) if (s.zh && !first.has(s.p)) first.set(s.p, s.zh);
+  return first.size ? [...first.values()].slice(0, 3).join('；') : shortMeaning(entry);
+}
+
+// 辭典內容更新後，讓從辭典收藏的字跟著更新。自己改過中文的不動；原本的中文留在 meaningOld
+async function syncMeanings() {
+  let changed = 0;
+  for (const { id, word, source, meaningEdited } of [...words]) {
+    if (source !== 'dict' || meaningEdited) continue;
+    const key = Dict.norm(word);
+    const entry = await Dict.getEntry(key).catch(() => null);
+    if (!entry) continue;
+    // 逐義資料抓不到（例如離線）就先跳過，下次再更新
+    const meaning = await dictMeaning(key, entry).catch(() => null);
+    // 等資料的期間這個字可能被刪除或編輯過，重新取一次
+    const w = words.find(x => x.id === id);
+    if (!w || w.meaningEdited || !meaning || meaning === w.meaning) continue;
+    w.meaningOld ??= w.meaning;
+    w.meaning = meaning;
+    await db.put('words', w);
+    changed++;
+  }
+  if (changed) renderList();
+}
+
 async function toggleStar(key, entry) {
   const btn = $('#star');
   btn.disabled = true;
@@ -410,7 +439,7 @@ async function toggleStar(key, entry) {
       await saveWord({
         word: entry.w,
         phonetic: ipa || (entry.ph ? `/${entry.ph}/` : ''),
-        meaning: shortMeaning(entry),
+        meaning: await dictMeaning(key, entry).catch(() => shortMeaning(entry)),
         pos: Dict.posLabels(entry),
         example: '', note: '',
         known: false, createdAt: Date.now(), starredAt: Date.now(), practice: {}, source: 'dict',
