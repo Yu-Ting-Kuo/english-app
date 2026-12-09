@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121168963",
+      "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+      "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of Humanitarian Affairs (OCHA) told journalists in New York on Tuesday, briefing from the country’s capital…",
+      "url": "https://news.un.org/en/story/2026/12/1168963",
+      "publishedAt": "2026-12-08T12:00:00Z",
+      "vocabulary": [
+        "catastrophic",
+        "humanitarian",
+        "capital",
+        "response"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNICEF-Somalia.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121168951",
       "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
       "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Monday.",
@@ -85,20 +99,6 @@
         "tackle"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/11-11-2026_UNESCO_Mexico-01.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121168913",
-      "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
-      "summary": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.",
-      "url": "https://news.un.org/en/story/2026/12/1168913",
-      "publishedAt": "2026-12-01T12:00:00Z",
-      "vocabulary": [
-        "telltale",
-        "freshwater",
-        "deepest",
-        "miles"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026_Baikal%203.jpg/image560x340cropped.jpg"
     }
   ]
 }
