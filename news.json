@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121168992",
+      "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+      "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
+      "url": "https://news.un.org/en/story/2026/12/1168992",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "vocabulary": [
+        "powerless",
+        "hungry",
+        "plenty",
+        "stage"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121168983",
       "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
       "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
@@ -86,20 +100,6 @@
         "increased"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-indonesia-HIV.png/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121168936",
-      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-      "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
-      "url": "https://news.un.org/en/story/2026/12/1168936",
-      "publishedAt": "2026-12-04T12:00:00Z",
-      "vocabulary": [
-        "farmer",
-        "scale",
-        "means",
-        "agency"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_FAO_DRC.jpg/image560x340cropped.jpg"
     }
   ]
 }
