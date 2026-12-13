@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121168987",
+      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+      "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
+      "url": "https://news.un.org/en/story/2026/12/1168987",
+      "publishedAt": "2026-12-12T12:00:00Z",
+      "vocabulary": [
+        "debris",
+        "historic",
+        "waste",
+        "devastating"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNNews_Firas_Market_02.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121168992",
       "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
       "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
@@ -86,20 +100,6 @@
         "marriage"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026-Spotlight-Initiative-Malawi-01.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121168940",
-      "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
-      "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
-      "url": "https://news.un.org/en/story/2026/12/1168940",
-      "publishedAt": "2026-12-05T12:00:00Z",
-      "vocabulary": [
-        "therapy",
-        "coverage",
-        "treatment",
-        "increased"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/02-12-2026-indonesia-HIV.png/image560x340cropped.jpg"
     }
   ]
 }
