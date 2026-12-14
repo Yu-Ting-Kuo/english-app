@@ -4,18 +4,32 @@
   "retentionDays": 7,
   "articles": [
     {
-      "id": "httpsnewsunorgenstory2026121168987",
-      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-      "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-      "url": "https://news.un.org/en/story/2026/12/1168987",
+      "id": "httpsnewsunorgenstory2026121168986",
+      "title": "Treating malnutrition, one child at a time in central Haiti",
+      "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
+      "url": "https://news.un.org/en/story/2026/12/1168986",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "vocabulary": [
+        "greenery",
+        "malnutrition",
+        "vegetation",
+        "thick"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg"
+    },
+    {
+      "id": "httpsnewsunorgenstory2026121168994",
+      "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
+      "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.",
+      "url": "https://news.un.org/en/story/2026/12/1168994",
       "publishedAt": "2026-12-12T12:00:00Z",
       "vocabulary": [
-        "debris",
-        "historic",
-        "waste",
-        "devastating"
+        "invitation",
+        "influence",
+        "message",
+        "future"
       ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNNews_Firas_Market_02.jpg/image560x340cropped.jpg"
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UN-Youth-Office-Germany.jpg/image560x340cropped.jpg"
     },
     {
       "id": "httpsnewsunorgenstory2026121168992",
@@ -86,20 +100,6 @@
         "humanitarian"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_01.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121168939",
-      "title": "Malawi: From surviving child marriage to running a business",
-      "summary": "In a small village in the Ntchisi district, about 90 minutes from Malawi’s capital of Lilongwe, 22-year-old Anesi gives a tour of her flourishing livestock business, something she thought was impossible five years ago.",
-      "url": "https://news.un.org/en/story/2026/12/1168939",
-      "publishedAt": "2026-12-06T12:00:00Z",
-      "vocabulary": [
-        "livestock",
-        "impossible",
-        "district",
-        "marriage"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/30-11-2026-Spotlight-Initiative-Malawi-01.jpg/image560x340cropped.jpg"
     }
   ]
 }
