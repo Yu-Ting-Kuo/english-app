@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121169018",
+      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+      "url": "https://news.un.org/en/story/2026/12/1169018",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "vocabulary": [
+        "preliminary",
+        "violence",
+        "capital",
+        "security"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/16-12-2026-Haiti-violence-03.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121169009",
       "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
       "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
@@ -86,20 +100,6 @@
         "chief"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/05-05-2026-UNICEF-Power_Cut.jpeg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121168971",
-      "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
-      "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
-      "url": "https://news.un.org/en/story/2026/12/1168971",
-      "publishedAt": "2026-12-09T12:00:00Z",
-      "vocabulary": [
-        "displacement",
-        "pregnant",
-        "assistance",
-        "protection"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/19-05-2026-WFP-Myanmar.jpg/image560x340cropped.jpg"
     }
   ]
 }
