@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121169024",
+      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+      "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council…",
+      "url": "https://news.un.org/en/story/2026/12/1169024",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "vocabulary": [
+        "uphill",
+        "remains",
+        "struggle",
+        "justice"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2018/11/23-11-2018_UNIC_DSM-March.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121169018",
       "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
       "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
@@ -86,20 +100,6 @@
         "stage"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121168983",
-      "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-      "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
-      "url": "https://news.un.org/en/story/2026/12/1168983",
-      "publishedAt": "2026-12-10T12:00:00Z",
-      "vocabulary": [
-        "fertilizer",
-        "grain",
-        "mechanism",
-        "chief"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/05-05-2026-UNICEF-Power_Cut.jpeg/image560x340cropped.jpg"
     }
   ]
 }
