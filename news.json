@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121169032",
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+      "url": "https://news.un.org/en/story/2026/12/1169032",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "vocabulary": [
+        "offline",
+        "inclusive",
+        "accountable",
+        "artificial"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121169024",
       "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
       "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council…",
@@ -86,20 +100,6 @@
         "future"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UN-Youth-Office-Germany.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121168992",
-      "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-      "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
-      "url": "https://news.un.org/en/story/2026/12/1168992",
-      "publishedAt": "2026-12-11T12:00:00Z",
-      "vocabulary": [
-        "powerless",
-        "hungry",
-        "plenty",
-        "stage"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-UNNews-UNICEF-80-Event.png/image560x340cropped.jpg"
     }
   ]
 }
