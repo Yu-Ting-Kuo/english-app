@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121169026",
+      "title": "The courage to speak out and defend human rights",
+      "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+      "url": "https://news.un.org/en/story/2026/12/1169026",
+      "publishedAt": "2026-12-20T12:00:00Z",
+      "vocabulary": [
+        "inclusive",
+        "aspiration",
+        "courage",
+        "greatest"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_4.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121169022",
       "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
       "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
@@ -86,20 +100,6 @@
         "global"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121168986",
-      "title": "Treating malnutrition, one child at a time in central Haiti",
-      "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
-      "url": "https://news.un.org/en/story/2026/12/1168986",
-      "publishedAt": "2026-12-13T12:00:00Z",
-      "vocabulary": [
-        "greenery",
-        "malnutrition",
-        "vegetation",
-        "thick"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNOCAH-Haiti-05.jpg/image560x340cropped.jpg"
     }
   ]
 }
