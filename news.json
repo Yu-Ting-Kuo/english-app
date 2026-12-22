@@ -4,18 +4,32 @@
   "retentionDays": 7,
   "articles": [
     {
-      "id": "httpsnewsunorgenstory2026121169026",
-      "title": "The courage to speak out and defend human rights",
-      "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-      "url": "https://news.un.org/en/story/2026/12/1169026",
+      "id": "httpsnewsunorgenstory2026121169043",
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+      "url": "https://news.un.org/en/story/2026/12/1169043",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "vocabulary": [
+        "drone",
+        "southeastern",
+        "coordination",
+        "concern"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image560x340cropped.jpg"
+    },
+    {
+      "id": "httpsnewsunorgenstory2026121169037",
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
+      "url": "https://news.un.org/en/story/2026/12/1169037",
       "publishedAt": "2026-12-20T12:00:00Z",
       "vocabulary": [
-        "inclusive",
-        "aspiration",
-        "courage",
-        "greatest"
+        "outbreak",
+        "urgent",
+        "eastern",
+        "chief"
       ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026_UNMexico_HumanRights_4.jpg/image560x340cropped.jpg"
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg"
     },
     {
       "id": "httpsnewsunorgenstory2026121169022",
@@ -86,20 +100,6 @@
         "potential"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UN-GA-artificial-intelligence.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121169002",
-      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-      "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
-      "url": "https://news.un.org/en/story/2026/12/1169002",
-      "publishedAt": "2026-12-14T12:00:00Z",
-      "vocabulary": [
-        "watchdog",
-        "deadly",
-        "chemical",
-        "global"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/08-12-2025-UNICEF-Syria.jpg/image560x340cropped.jpg"
     }
   ]
 }
