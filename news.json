@@ -4,6 +4,18 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121169068",
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+      "url": "https://news.un.org/en/story/2026/12/1169068",
+      "publishedAt": "2026-12-26T12:00:00Z",
+      "vocabulary": [
+        "emergency",
+        "field"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-News-Dubai-Aid-Hub-04.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121169074",
       "title": "Christmas in Gaza: Wishes of peace and justice for all",
       "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
@@ -86,20 +98,6 @@
         "chief"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121169022",
-      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
-      "url": "https://news.un.org/en/story/2026/12/1169022",
-      "publishedAt": "2026-12-19T12:00:00Z",
-      "vocabulary": [
-        "schoolgirl",
-        "harder",
-        "explicit",
-        "longer"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026_Adobe_deep-fake.jpg/image560x340cropped.jpg"
     }
   ]
 }
