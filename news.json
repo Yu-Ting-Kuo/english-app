@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121169077",
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+      "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
+      "url": "https://news.un.org/en/story/2026/12/1169077",
+      "publishedAt": "2026-12-27T12:00:00Z",
+      "vocabulary": [
+        "spill",
+        "trigger",
+        "assistance",
+        "emergency"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-26-Ecuador_01.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121169068",
       "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
       "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
@@ -84,20 +98,6 @@
         "concern"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121169037",
-      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-      "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
-      "url": "https://news.un.org/en/story/2026/12/1169037",
-      "publishedAt": "2026-12-20T12:00:00Z",
-      "vocabulary": [
-        "outbreak",
-        "urgent",
-        "eastern",
-        "chief"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg"
     }
   ]
 }
