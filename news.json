@@ -4,6 +4,20 @@
   "retentionDays": 7,
   "articles": [
     {
+      "id": "httpsnewsunorgenstory2026121169086",
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+      "url": "https://news.un.org/en/story/2026/12/1169086",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "vocabulary": [
+        "famine",
+        "slash",
+        "assistance",
+        "fewer"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/30-09-2026-IOM-Sudan-05.jpg/image560x340cropped.jpg"
+    },
+    {
       "id": "httpsnewsunorgenstory2026121169082",
       "title": "Afghanistan faces deepening humanitarian crisis in 2027",
       "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
@@ -84,20 +98,6 @@
         "scale"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121169052",
-      "title": "UN80: What’s changed, what’s next and why UN reform matters",
-      "summary": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform.",
-      "url": "https://news.un.org/en/story/2026/12/1169052",
-      "publishedAt": "2026-12-22T12:00:00Z",
-      "vocabulary": [
-        "groundwork",
-        "cooperation",
-        "efficient",
-        "phase"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/17-06-2026-UN-News-Guy-Ryder-02.jpg/image560x340cropped.jpg"
     }
   ]
 }
