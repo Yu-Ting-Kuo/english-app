@@ -4,18 +4,32 @@
   "retentionDays": 7,
   "articles": [
     {
-      "id": "httpsnewsunorgenstory2026121169086",
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
-      "url": "https://news.un.org/en/story/2026/12/1169086",
+      "id": "httpsnewsunorgenstory2026121169090",
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
+      "url": "https://news.un.org/en/story/2026/12/1169090",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "vocabulary": [
+        "outbreak",
+        "virus",
+        "health",
+        "confirmed"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image560x340cropped.jpg"
+    },
+    {
+      "id": "httpsnewsunorgenstory2026121169087",
+      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+      "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
+      "url": "https://news.un.org/en/story/2026/12/1169087",
       "publishedAt": "2026-12-29T12:00:00Z",
       "vocabulary": [
-        "famine",
-        "slash",
-        "assistance",
-        "fewer"
+        "migration",
+        "crisis",
+        "agency",
+        "increase"
       ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/30-09-2026-IOM-Sudan-05.jpg/image560x340cropped.jpg"
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg"
     },
     {
       "id": "httpsnewsunorgenstory2026121169082",
@@ -84,20 +98,6 @@
         "status"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-06-2021-Somali-Maine-05.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121169066",
-      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
-      "url": "https://news.un.org/en/story/2026/12/1169066",
-      "publishedAt": "2026-12-23T12:00:00Z",
-      "vocabulary": [
-        "airstrike",
-        "coordination",
-        "settler",
-        "scale"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image560x340cropped.jpg"
     }
   ]
 }
