@@ -1,0 +1,5031 @@
+{
+ "sexually": [
+  {
+   "p": "adv",
+   "zh": "性方面地、與性有關地",
+   "ai": [
+    [
+     "Schools teach students how to prevent sexually transmitted diseases.",
+     "學校會教導學生如何預防性傳染病。"
+    ],
+    [
+     "The company fired a manager who had sexually harassed his staff.",
+     "公司開除了一名性騷擾部屬的主管。"
+    ]
+   ]
+  }
+ ],
+ "sexy": [
+  {
+   "p": "adj",
+   "zh": "性感的",
+   "ai": [
+    [
+     "She looked confident and sexy in the red dress.",
+     "她穿著那件紅洋裝，看起來既自信又性感。"
+    ],
+    [
+     "Many fans think his deep voice is sexy.",
+     "很多粉絲覺得他低沉的嗓音很性感。"
+    ]
+   ]
+  }
+ ],
+ "smack": [
+  {
+   "p": "v",
+   "zh": "拍打、打巴掌",
+   "ai": [
+    [
+     "He smacked the mosquito on his arm.",
+     "他啪的一聲打死手臂上的蚊子。"
+    ],
+    [
+     "You should never smack a child in anger.",
+     "絕對不可以在氣頭上打小孩。"
+    ]
+   ]
+  },
+  {
+   "p": "n",
+   "zh": "一巴掌、啪的一聲",
+   "ai": [
+    [
+     "The book hit the floor with a loud smack.",
+     "那本書啪的一聲重重掉在地上。"
+    ],
+    [
+     "She gave the old TV a smack, and it started working again.",
+     "她拍了那台舊電視一下，它就又能看了。"
+    ]
+   ]
+  },
+  {
+   "p": "adv",
+   "zh": "正好、不偏不倚（smack in the middle）",
+   "ai": [
+    [
+     "Our hotel was smack in the middle of the old town.",
+     "我們的飯店就在老城區的正中央。"
+    ],
+    [
+     "The ball landed smack in front of the goal.",
+     "球不偏不倚落在球門正前方。"
+    ]
+   ]
+  }
+ ],
+ "nude": [
+  {
+   "p": "adj",
+   "zh": "裸體的",
+   "ai": [
+    [
+     "The museum has a famous nude statue from ancient Greece.",
+     "那間博物館有一尊著名的古希臘裸體雕像。"
+    ],
+    [
+     "The artist hired a nude model for the drawing class.",
+     "那位藝術家為素描課請了一位裸體模特兒。"
+    ]
+   ]
+  },
+  {
+   "p": "n",
+   "zh": "裸體畫、裸體雕像",
+   "ai": [
+    [
+     "This nude was painted in the sixteenth century.",
+     "這幅裸體畫繪於十六世紀。"
+    ],
+    [
+     "The gallery sold a nude by a young French artist.",
+     "那間畫廊賣出一幅法國年輕畫家的裸體畫。"
+    ]
+   ]
+  }
+ ],
+ "lust": [
+  {
+   "p": "n",
+   "zh": "強烈的慾望、渴望",
+   "ai": [
+    [
+     "His lust for power destroyed his friendships.",
+     "他對權力的渴望毀了他的友情。"
+    ],
+    [
+     "She has a real lust for life and adventure.",
+     "她對生活和冒險充滿熱情。"
+    ]
+   ]
+  }
+ ],
+ "bum": [
+  {
+   "p": "n",
+   "zh": "流浪漢、遊民",
+   "ai": [
+    [
+     "The movie is about a bum who becomes a millionaire.",
+     "這部電影講的是一個流浪漢變成百萬富翁的故事。"
+    ],
+    [
+     "It is rude to call a homeless person a bum.",
+     "用 bum 來稱呼無家者很不禮貌。"
+    ]
+   ]
+  },
+  {
+   "p": "n",
+   "zh": "屁股（口語）",
+   "ai": [
+    [
+     "The little boy slipped and fell on his bum.",
+     "小男孩滑了一跤，一屁股跌坐在地上。"
+    ],
+    [
+     "My bum hurts after sitting on this hard chair all day.",
+     "在這張硬椅子上坐了一整天，我的屁股好痛。"
+    ]
+   ]
+  }
+ ],
+ "prostitution": [
+  {
+   "p": "n",
+   "zh": "賣淫、性交易",
+   "ai": [
+    [
+     "Prostitution is illegal in many countries.",
+     "性交易在許多國家是違法的。"
+    ],
+    [
+     "The charity helps women escape from prostitution.",
+     "那個慈善團體幫助女性脫離賣淫生活。"
+    ]
+   ]
+  }
+ ],
+ "pornography": [
+  {
+   "p": "n",
+   "zh": "色情書刊、色情影片",
+   "ai": [
+    [
+     "Parents can use this filter to block online pornography.",
+     "家長可以用這個過濾器封鎖網路色情內容。"
+    ],
+    [
+     "The law bans the sale of pornography to minors.",
+     "法律禁止販售色情書刊給未成年人。"
+    ]
+   ]
+  }
+ ],
+ "erotic": [
+  {
+   "p": "adj",
+   "zh": "情色的、性愛的",
+   "ai": [
+    [
+     "The museum put the erotic paintings in a separate room.",
+     "博物館把情色畫作放在獨立的展間。"
+    ],
+    [
+     "Critics praised the novel but found some scenes too erotic.",
+     "評論家稱讚這部小說，但認為有些場景過於情色。"
+    ]
+   ]
+  }
+ ],
+ "ghetto": [
+  {
+   "p": "n",
+   "zh": "貧民區、少數族裔聚居區",
+   "ai": [
+    [
+     "He grew up in a ghetto and later became a lawyer.",
+     "他在貧民區長大，後來當上律師。"
+    ],
+    [
+     "The city promised to improve housing in the ghetto.",
+     "市政府承諾改善貧民區的住宅。"
+    ]
+   ]
+  },
+  {
+   "p": "n",
+   "zh": "猶太人區（歷史）",
+   "ai": [
+    [
+     "The Nazis forced thousands of Jews into the ghetto.",
+     "納粹把數千名猶太人趕進猶太人區。"
+    ],
+    [
+     "Her grandmother survived the Warsaw ghetto.",
+     "她的祖母從華沙猶太區倖存下來。"
+    ]
+   ]
+  }
+ ],
+ "interdisciplinary": [
+  {
+   "p": "adj",
+   "zh": "跨學科的",
+   "ai": [
+    [
+     "The university set up an interdisciplinary research center.",
+     "那所大學成立了一個跨學科研究中心。"
+    ],
+    [
+     "Climate change is an interdisciplinary problem.",
+     "氣候變遷是個跨學科的問題。"
+    ]
+   ]
+  }
+ ],
+ "mucosa": [
+  {
+   "p": "n",
+   "zh": "黏膜",
+   "ai": [
+    [
+     "Alcohol can damage the mucosa of the stomach.",
+     "酒精會損傷胃黏膜。"
+    ],
+    [
+     "The doctor checked the nasal mucosa for swelling.",
+     "醫生檢查鼻黏膜有沒有腫脹。"
+    ]
+   ]
+  }
+ ],
+ "distal": [
+  {
+   "p": "adj",
+   "zh": "遠端的（醫學）",
+   "ai": [
+    [
+     "The X-ray showed a break at the distal end of the bone.",
+     "X 光顯示骨頭的遠端有骨折。"
+    ],
+    [
+     "The doctor found the problem in the distal part of the artery.",
+     "醫生在動脈的遠端發現了問題。"
+    ]
+   ]
+  }
+ ],
+ "subscale": [
+  {
+   "p": "n",
+   "zh": "分量表",
+   "ai": [
+    [
+     "The anxiety subscale has seven questions.",
+     "焦慮分量表有七個題目。"
+    ],
+    [
+     "Scores on each subscale are added together at the end.",
+     "最後會把各分量表的分數加總起來。"
+    ]
+   ]
+  }
+ ],
+ "ulcerative": [
+  {
+   "p": "adj",
+   "zh": "潰瘍性的",
+   "ai": [
+    [
+     "He was diagnosed with ulcerative colitis last year.",
+     "他去年被診斷出患有潰瘍性結腸炎。"
+    ],
+    [
+     "The new drug treats ulcerative diseases of the bowel.",
+     "這種新藥用來治療腸道的潰瘍性疾病。"
+    ]
+   ]
+  }
+ ],
+ "mph": [
+  {
+   "p": "n",
+   "zh": "每小時…英里（時速）",
+   "ai": [
+    [
+     "The speed limit on this road is 55 mph.",
+     "這條路的速限是每小時 55 英里。"
+    ],
+    [
+     "Winds of over 100 mph hit the coast last night.",
+     "昨晚時速超過 100 英里的強風侵襲沿岸。"
+    ]
+   ]
+  }
+ ],
+ "tbsp": [
+  {
+   "p": "n",
+   "zh": "湯匙、大匙（15 毫升）",
+   "ai": [
+    [
+     "Add 2 tbsp of olive oil to the pan.",
+     "在平底鍋裡加入 2 大匙橄欖油。"
+    ],
+    [
+     "Mix 1 tbsp of sugar with the warm milk.",
+     "把 1 大匙糖加進溫牛奶裡拌勻。"
+    ]
+   ]
+  }
+ ],
+ "tsp": [
+  {
+   "p": "n",
+   "zh": "茶匙、一茶匙的量",
+   "ai": [
+    [
+     "Add 1 tsp of salt to the boiling water.",
+     "在滾水中加入 1 茶匙鹽。"
+    ],
+    [
+     "The recipe calls for half a tsp of vanilla.",
+     "食譜上寫要半茶匙香草精。"
+    ]
+   ]
+  }
+ ],
+ "molest": [
+  {
+   "p": "v",
+   "zh": "猥褻、性騷擾",
+   "ai": [
+    [
+     "The coach was jailed for molesting a player.",
+     "那名教練因猥褻球員而入獄。"
+    ],
+    [
+     "Anyone who molests a child must face the law.",
+     "猥褻兒童的人必須受到法律制裁。"
+    ]
+   ]
+  }
+ ],
+ "rapist": [
+  {
+   "p": "n",
+   "zh": "強姦犯",
+   "ai": [
+    [
+     "The rapist was sentenced to twenty years in prison.",
+     "那名強姦犯被判處二十年徒刑。"
+    ],
+    [
+     "DNA evidence helped the police catch the rapist.",
+     "DNA 證據協助警方逮到了強姦犯。"
+    ]
+   ]
+  }
+ ],
+ "psychosocial": [
+  {
+   "p": "adj",
+   "zh": "社會心理的",
+   "ai": [
+    [
+     "Cancer patients often need psychosocial support.",
+     "癌症病患往往需要社會心理方面的支持。"
+    ],
+    [
+     "The study looks at the psychosocial effects of losing a job.",
+     "這項研究探討失業對社會心理的影響。"
+    ]
+   ]
+  }
+ ],
+ "mantra": [
+  {
+   "p": "n",
+   "zh": "咒語（冥想時反覆唸誦的詞句）",
+   "ai": [
+    [
+     "She closes her eyes and repeats a mantra every morning.",
+     "她每天早上都會閉上眼睛反覆唸誦咒語。"
+    ],
+    [
+     "The monks chanted the mantra for an hour.",
+     "僧侶們誦唸了一小時的咒語。"
+    ]
+   ]
+  },
+  {
+   "p": "n",
+   "zh": "口頭禪、常掛在嘴邊的信條",
+   "ai": [
+    [
+     "\"Less is more\" has become the designer's mantra.",
+     "「少即是多」已經成了那位設計師的信條。"
+    ],
+    [
+     "Our boss's mantra is that the customer always comes first.",
+     "我們老闆的口頭禪是顧客永遠第一。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "clinician": [
+  {
+   "p": "n",
+   "zh": "臨床醫師",
+   "ai": [
+    [
+     "Every patient is examined by an experienced clinician.",
+     "每位病患都由經驗豐富的臨床醫師診察。"
+    ],
+    [
+     "Clinicians reported fewer side effects with the new drug.",
+     "臨床醫師回報新藥的副作用比較少。"
+    ]
+   ]
+  }
+ ],
+ "shredded": [
+  {
+   "p": "adj",
+   "zh": "切成細絲的、撕碎的",
+   "ai": [
+    [
+     "Sprinkle some shredded cheese on top of the pizza.",
+     "在披薩上撒一些起司絲。"
+    ],
+    [
+     "She made a salad with shredded cabbage and carrots.",
+     "她用高麗菜絲和紅蘿蔔絲做了沙拉。"
+    ]
+   ]
+  }
+ ],
+ "stressor": [
+  {
+   "p": "n",
+   "zh": "壓力源",
+   "ai": [
+    [
+     "Money is a major stressor for many young couples.",
+     "對許多年輕夫妻來說，金錢是主要的壓力來源。"
+    ],
+    [
+     "Try to list every stressor in your daily life.",
+     "試著列出日常生活中的每個壓力源。"
+    ]
+   ]
+  }
+ ],
+ "dope": [
+  {
+   "p": "n",
+   "zh": "毒品（俚語，尤指大麻）",
+   "ai": [
+    [
+     "The police found dope hidden under the car seat.",
+     "警察在汽車座椅下找到藏匿的毒品。"
+    ],
+    [
+     "He lost his job because he was selling dope.",
+     "他因為販毒而丟了工作。"
+    ]
+   ]
+  },
+  {
+   "p": "adj",
+   "zh": "超讚的（美式俚語）",
+   "ai": [
+    [
+     "Your new sneakers are dope!",
+     "你的新球鞋超讚的！"
+    ],
+    [
+     "That was a dope concert last night.",
+     "昨晚那場演唱會真是太讚了。"
+    ]
+   ]
+  }
+ ],
+ "jihad": [
+  {
+   "p": "n",
+   "zh": "聖戰",
+   "ai": [
+    [
+     "The group's leader called for a jihad against the government.",
+     "該組織的領袖號召對政府發動聖戰。"
+    ],
+    [
+     "Many Muslims see jihad as a personal struggle to be better.",
+     "許多穆斯林把 jihad 視為自我精進的努力。"
+    ]
+   ]
+  }
+ ],
+ "reasonableness": [
+  {
+   "p": "n",
+   "zh": "合理性",
+   "ai": [
+    [
+     "The judge questioned the reasonableness of the fee.",
+     "法官質疑這筆費用的合理性。"
+    ],
+    [
+     "I was impressed by the reasonableness of her request.",
+     "她的要求很合理，令我印象深刻。"
+    ]
+   ]
+  }
+ ],
+ "met": [
+  {
+   "p": "v",
+   "zh": "遇見、見面（meet 的過去式與過去分詞）",
+   "ai": [
+    [
+     "We met at a friend's wedding five years ago.",
+     "我們五年前在朋友的婚禮上認識。"
+    ],
+    [
+     "Have you met our new neighbor yet?",
+     "你見過我們的新鄰居了嗎？"
+    ]
+   ]
+  },
+  {
+   "p": "v",
+   "zh": "達到、符合（要求、期限）",
+   "ai": [
+    [
+     "The team worked all night and met the deadline.",
+     "團隊熬夜趕工，如期完成了。"
+    ],
+    [
+     "The product has met all the safety standards.",
+     "這項產品已符合所有安全標準。"
+    ]
+   ]
+  }
+ ],
+ "unspoken": [
+  {
+   "p": "adj",
+   "zh": "未說出口的、心照不宣的",
+   "ai": [
+    [
+     "There was an unspoken agreement between the two brothers.",
+     "兩兄弟之間有一種心照不宣的默契。"
+    ],
+    [
+     "Her eyes were full of unspoken sadness.",
+     "她眼中滿是說不出口的悲傷。"
+    ]
+   ]
+  }
+ ],
+ "deviance": [
+  {
+   "p": "n",
+   "zh": "偏差行為、越軌行為",
+   "ai": [
+    [
+     "The sociology class is studying crime and deviance.",
+     "社會學課正在研究犯罪與偏差行為。"
+    ],
+    [
+     "What one culture calls deviance may be normal in another.",
+     "某個文化眼中的偏差行為，在另一個文化可能很正常。"
+    ]
+   ]
+  }
+ ],
+ "epithelial": [
+  {
+   "p": "adj",
+   "zh": "上皮的",
+   "ai": [
+    [
+     "Epithelial cells cover the surface of the skin.",
+     "上皮細胞覆蓋皮膚表面。"
+    ],
+    [
+     "The virus attacks epithelial tissue in the lungs.",
+     "這種病毒會攻擊肺部的上皮組織。"
+    ]
+   ]
+  }
+ ],
+ "rectal": [
+  {
+   "p": "adj",
+   "zh": "直腸的",
+   "ai": [
+    [
+     "The nurse took the baby's rectal temperature.",
+     "護理師幫寶寶量了肛溫。"
+    ],
+    [
+     "Early screening can find rectal cancer in time.",
+     "及早篩檢可以及時發現直腸癌。"
+    ]
+   ]
+  }
+ ],
+ "endoscopy": [
+  {
+   "p": "n",
+   "zh": "內視鏡檢查",
+   "ai": [
+    [
+     "Do not eat for eight hours before the endoscopy.",
+     "做內視鏡檢查前八小時請不要進食。"
+    ],
+    [
+     "The endoscopy showed a small ulcer in his stomach.",
+     "內視鏡檢查顯示他的胃有個小潰瘍。"
+    ]
+   ]
+  }
+ ],
+ "antisocial": [
+  {
+   "p": "adj",
+   "zh": "反社會的、妨害他人的",
+   "ai": [
+    [
+     "Playing loud music at midnight is antisocial behavior.",
+     "半夜大聲放音樂是妨害他人的行為。"
+    ],
+    [
+     "The police are trying to reduce antisocial behavior downtown.",
+     "警方正努力減少市中心的反社會行為。"
+    ]
+   ]
+  },
+  {
+   "p": "adj",
+   "zh": "不愛社交的",
+   "ai": [
+    [
+     "I'm not being antisocial; I'm just tired tonight.",
+     "我不是不愛社交，只是今晚很累。"
+    ],
+    [
+     "He seemed antisocial at first, but he was only shy.",
+     "他起初看似不愛理人，其實只是害羞。"
+    ]
+   ]
+  }
+ ],
+ "improperly": [
+  {
+   "p": "adv",
+   "zh": "不當地、不正確地",
+   "ai": [
+    [
+     "The accident happened because the machine was improperly installed.",
+     "這起意外是因為機器安裝不當而發生的。"
+    ],
+    [
+     "Food that is improperly stored can make you sick.",
+     "食物保存不當可能會讓人生病。"
+    ]
+   ]
+  }
+ ],
+ "tranquillity": [
+  {
+   "p": "n",
+   "zh": "寧靜、平靜（英式拼法）",
+   "ai": [
+    [
+     "We enjoyed the tranquillity of the mountain village.",
+     "我們很享受那座山村的寧靜。"
+    ],
+    [
+     "The noise of traffic broke the tranquillity of the garden.",
+     "車聲打破了花園的寧靜。"
+    ]
+   ]
+  }
+ ],
+ "unexplained": [
+  {
+   "p": "adj",
+   "zh": "原因不明的、未獲解釋的",
+   "ai": [
+    [
+     "The police are looking into his unexplained death.",
+     "警方正在調查他離奇的死因。"
+    ],
+    [
+     "See a doctor if you have unexplained weight loss.",
+     "如果體重不明原因下降，請去看醫生。"
+    ]
+   ]
+  }
+ ],
+ "led": [
+  {
+   "p": "v",
+   "zh": "帶領、導致（lead 的過去式與過去分詞）",
+   "ai": [
+    [
+     "She led the team to victory in the final.",
+     "她帶領球隊在決賽中獲勝。"
+    ],
+    [
+     "Heavy rain led to floods in the south.",
+     "大雨導致南部淹水。"
+    ]
+   ]
+  }
+ ],
+ "correctness": [
+  {
+   "p": "n",
+   "zh": "正確性",
+   "ai": [
+    [
+     "Please check the correctness of your data before you submit it.",
+     "提交前請檢查資料的正確性。"
+    ],
+    [
+     "The program tests the correctness of each answer.",
+     "這個程式會檢驗每個答案是否正確。"
+    ]
+   ]
+  }
+ ],
+ "composting": [
+  {
+   "p": "n",
+   "zh": "堆肥（製作）",
+   "ai": [
+    [
+     "Composting turns kitchen waste into rich soil.",
+     "堆肥能把廚餘變成肥沃的土壤。"
+    ],
+    [
+     "The school started a composting program last spring.",
+     "學校去年春天開始推行堆肥計畫。"
+    ]
+   ]
+  }
+ ],
+ "airwaves": [
+  {
+   "p": "n",
+   "zh": "廣播電視頻道、無線電波",
+   "ai": [
+    [
+     "The song was all over the airwaves that summer.",
+     "那年夏天到處都在播這首歌。"
+    ],
+    [
+     "The government controls who can use the public airwaves.",
+     "政府管制哪些人可以使用公共電波。"
+    ]
+   ]
+  }
+ ],
+ "cyberspace": [
+  {
+   "p": "n",
+   "zh": "網路空間、虛擬世界",
+   "ai": [
+    [
+     "Teenagers spend hours every day in cyberspace.",
+     "青少年每天花好幾個小時待在網路世界。"
+    ],
+    [
+     "Crimes in cyberspace are difficult to trace.",
+     "網路空間中的犯罪很難追查。"
+    ]
+   ]
+  }
+ ],
+ "attractiveness": [
+  {
+   "p": "n",
+   "zh": "吸引力",
+   "ai": [
+    [
+     "Low taxes add to the city's attractiveness for business.",
+     "低稅率增加了這座城市對企業的吸引力。"
+    ],
+    [
+     "Physical attractiveness is not the key to a happy marriage.",
+     "外貌的吸引力不是婚姻幸福的關鍵。"
+    ]
+   ]
+  }
+ ],
+ "intrinsically": [
+  {
+   "p": "adv",
+   "zh": "本質上",
+   "ai": [
+    [
+     "Nothing about this job is intrinsically difficult.",
+     "這份工作本質上並不難。"
+    ],
+    [
+     "Some people believe that war is intrinsically evil.",
+     "有些人認為戰爭在本質上就是邪惡的。"
+    ]
+   ]
+  }
+ ],
+ "burnt": [
+  {
+   "p": "adj",
+   "zh": "燒焦的、燙傷的",
+   "ai": [
+    [
+     "The kitchen smelled of burnt toast.",
+     "廚房裡有股吐司燒焦的味道。"
+    ],
+    [
+     "Put your burnt finger under cold water right away.",
+     "趕快把燙傷的手指放到冷水下沖。"
+    ]
+   ]
+  }
+ ],
+ "woven": [
+  {
+   "p": "adj",
+   "zh": "編織的",
+   "ai": [
+    [
+     "She carried the fruit in a woven basket.",
+     "她用編織籃裝著水果。"
+    ],
+    [
+     "These mats are woven from dried grass.",
+     "這些墊子是用乾草編成的。"
+    ]
+   ]
+  }
+ ],
+ "mammogram": [
+  {
+   "p": "n",
+   "zh": "乳房 X 光攝影",
+   "ai": [
+    [
+     "Women over 45 should have a mammogram every two years.",
+     "45 歲以上的女性應該每兩年做一次乳房 X 光攝影。"
+    ],
+    [
+     "The mammogram found the tumor at an early stage.",
+     "乳房 X 光攝影在早期就發現了腫瘤。"
+    ]
+   ]
+  }
+ ],
+ "brothel": [
+  {
+   "p": "n",
+   "zh": "妓院",
+   "ai": [
+    [
+     "The police closed down an illegal brothel near the port.",
+     "警方查封了港口附近一間非法妓院。"
+    ],
+    [
+     "The old building was once a brothel.",
+     "那棟老建築以前是間妓院。"
+    ]
+   ]
+  }
+ ],
+ "meltdown": [
+  {
+   "p": "n",
+   "zh": "（核反應爐的）爐心熔毀",
+   "ai": [
+    [
+     "The power cut nearly caused a meltdown at the plant.",
+     "停電差點導致核電廠爐心熔毀。"
+    ],
+    [
+     "Engineers worked for days to prevent a meltdown.",
+     "工程師連日搶修，以防止爐心熔毀。"
+    ]
+   ],
+   "src": "app"
+  },
+  {
+   "p": "n",
+   "zh": "（情緒或體系的）崩潰",
+   "ai": [
+    [
+     "The toddler had a meltdown in the toy store.",
+     "那個幼兒在玩具店裡大崩潰。"
+    ],
+    [
+     "Many people lost their savings in the financial meltdown.",
+     "許多人在金融崩盤中失去了積蓄。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "timescale": [
+  {
+   "p": "n",
+   "zh": "時程、時間範圍",
+   "ai": [
+    [
+     "What is the timescale for finishing the new bridge?",
+     "新橋完工的時程是多久？"
+    ],
+    [
+     "These changes happen over a very long timescale.",
+     "這些變化發生在很長的時間範圍裡。"
+    ]
+   ]
+  }
+ ],
+ "exec": [
+  {
+   "p": "n",
+   "zh": "主管（executive 的口語簡稱）",
+   "ai": [
+    [
+     "A top exec at the bank resigned yesterday.",
+     "那家銀行的一名高階主管昨天辭職了。"
+    ],
+    [
+     "She worked as an advertising exec in New York.",
+     "她曾在紐約擔任廣告公司主管。"
+    ]
+   ]
+  }
+ ],
+ "multivariate": [
+  {
+   "p": "adj",
+   "zh": "多變量的",
+   "ai": [
+    [
+     "We used multivariate analysis to study the data.",
+     "我們用多變量分析來研究這些資料。"
+    ],
+    [
+     "A multivariate model can explain the result better.",
+     "多變量模型更能解釋這個結果。"
+    ]
+   ]
+  }
+ ],
+ "bisexual": [
+  {
+   "p": "adj",
+   "zh": "雙性戀的",
+   "ai": [
+    [
+     "The actor told reporters that he is bisexual.",
+     "那位演員告訴記者自己是雙性戀。"
+    ],
+    [
+     "The group supports gay and bisexual students.",
+     "這個團體支持同性戀和雙性戀學生。"
+    ]
+   ]
+  },
+  {
+   "p": "n",
+   "zh": "雙性戀者",
+   "ai": [
+    [
+     "The survey included gay men, lesbians and bisexuals.",
+     "這項調查涵蓋男同志、女同志和雙性戀者。"
+    ],
+    [
+     "As a bisexual, she wanted to share her own story.",
+     "身為雙性戀者，她想分享自己的故事。"
+    ]
+   ]
+  }
+ ],
+ "melted": [
+  {
+   "p": "adj",
+   "zh": "融化的",
+   "ai": [
+    [
+     "Pour the melted butter over the popcorn.",
+     "把融化的奶油淋在爆米花上。"
+    ],
+    [
+     "The melted snow turned the path to mud.",
+     "融化的雪讓小路變得泥濘。"
+    ]
+   ]
+  }
+ ],
+ "lynch": [
+  {
+   "p": "v",
+   "zh": "以私刑處死",
+   "ai": [
+    [
+     "An angry mob tried to lynch the suspect.",
+     "憤怒的群眾企圖對嫌犯動用私刑。"
+    ],
+    [
+     "The film is about a man who was lynched for a crime he did not commit.",
+     "這部電影講述一個男人因莫須有的罪名遭私刑處死。"
+    ]
+   ]
+  }
+ ],
+ "unilaterally": [
+  {
+   "p": "adv",
+   "zh": "單方面地",
+   "ai": [
+    [
+     "The company unilaterally changed the terms of the contract.",
+     "公司單方面更改了合約條款。"
+    ],
+    [
+     "No country should act unilaterally on this issue.",
+     "任何國家都不該在這個議題上單方面行動。"
+    ]
+   ]
+  }
+ ],
+ "conceptualization": [
+  {
+   "p": "n",
+   "zh": "概念化、概念的形成",
+   "ai": [
+    [
+     "The conceptualization of the project took three months.",
+     "這項計畫的概念發想花了三個月。"
+    ],
+    [
+     "Her conceptualization of learning is based on real experience.",
+     "她對學習的概念是建立在實際經驗上。"
+    ]
+   ]
+  }
+ ],
+ "coupe": [
+  {
+   "p": "n",
+   "zh": "雙門轎車",
+   "ai": [
+    [
+     "He drives a red two-door coupe.",
+     "他開一輛紅色的雙門轎車。"
+    ],
+    [
+     "The new coupe is fast but has little space in the back.",
+     "這輛新款雙門跑車很快，但後座空間很小。"
+    ]
+   ]
+  }
+ ],
+ "misrepresentation": [
+  {
+   "p": "n",
+   "zh": "不實陳述、曲解",
+   "ai": [
+    [
+     "The article is a complete misrepresentation of my views.",
+     "這篇文章完全曲解了我的看法。"
+    ],
+    [
+     "The seller was sued for misrepresentation.",
+     "賣方因不實陳述而被告。"
+    ]
+   ]
+  }
+ ],
+ "modality": [
+  {
+   "p": "n",
+   "zh": "形式、方式",
+   "ai": [
+    [
+     "Online teaching is now a common modality of learning.",
+     "線上教學如今是很常見的學習形式。"
+    ],
+    [
+     "Doctors combined two treatment modalities for the patient.",
+     "醫生為那位病患結合了兩種治療方式。"
+    ]
+   ]
+  }
+ ],
+ "spec": [
+  {
+   "p": "n",
+   "zh": "規格",
+   "ai": [
+    [
+     "The phone has great specs for its price.",
+     "以這個價格來說，這支手機的規格很棒。"
+    ],
+    [
+     "Please check that the design meets the spec.",
+     "請確認設計符合規格。"
+    ]
+   ]
+  }
+ ],
+ "dept": [
+  {
+   "p": "n",
+   "zh": "部門、系（department 的縮寫）",
+   "ai": [
+    [
+     "Please send the form to the Sales Dept by Friday.",
+     "請在星期五前把表格寄到業務部。"
+    ],
+    [
+     "The sign on the door says \"Math Dept.\"",
+     "門上的牌子寫著「數學系」。"
+    ]
+   ]
+  }
+ ],
+ "lighted": [
+  {
+   "p": "adj",
+   "zh": "點亮的、有照明的",
+   "ai": [
+    [
+     "She carried a lighted candle into the dark room.",
+     "她拿著點燃的蠟燭走進黑暗的房間。"
+    ],
+    [
+     "The park has a lighted path for night runners.",
+     "公園裡有條附照明的步道，方便夜跑的人。"
+    ]
+   ]
+  }
+ ],
+ "harem": [
+  {
+   "p": "n",
+   "zh": "後宮、妻妾",
+   "ai": [
+    [
+     "The sultan's harem lived in a separate part of the palace.",
+     "蘇丹的後宮住在宮殿中獨立的區域。"
+    ],
+    [
+     "Tourists can visit the old harem in the palace.",
+     "遊客可以參觀宮殿裡古老的後宮。"
+    ]
+   ]
+  }
+ ],
+ "burned": [
+  {
+   "p": "adj",
+   "zh": "燒傷的、燒毀的",
+   "ai": [
+    [
+     "Firefighters searched the burned house for survivors.",
+     "消防員在燒毀的房子裡搜尋生還者。"
+    ],
+    [
+     "The nurse cleaned his burned hand carefully.",
+     "護理師小心地清理他燒傷的手。"
+    ]
+   ]
+  }
+ ],
+ "underclass": [
+  {
+   "p": "n",
+   "zh": "下層階級、社會底層",
+   "ai": [
+    [
+     "Poor education can create a permanent underclass.",
+     "教育不足可能造成永久的社會底層。"
+    ],
+    [
+     "The novel describes the lives of the urban underclass.",
+     "這部小說描寫都市底層人民的生活。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "reprocessing": [
+  {
+   "p": "n",
+   "zh": "再處理、再加工",
+   "ai": [
+    [
+     "The plant is used for the reprocessing of nuclear fuel.",
+     "這座工廠用來再處理核燃料。"
+    ],
+    [
+     "Reprocessing old plastic saves energy.",
+     "再加工舊塑膠可以節省能源。"
+    ]
+   ]
+  }
+ ],
+ "haemoglobin": [
+  {
+   "p": "n",
+   "zh": "血紅素（英式拼法）",
+   "ai": [
+    [
+     "Haemoglobin carries oxygen around the body.",
+     "血紅素負責把氧氣輸送到全身。"
+    ],
+    [
+     "Her haemoglobin level is lower than normal.",
+     "她的血紅素數值低於正常。"
+    ]
+   ]
+  }
+ ],
+ "aquifer": [
+  {
+   "p": "n",
+   "zh": "含水層",
+   "ai": [
+    [
+     "The village gets its water from an underground aquifer.",
+     "這個村莊的水來自地下含水層。"
+    ],
+    [
+     "Too many wells are drying up the aquifer.",
+     "水井太多，正使含水層逐漸乾涸。"
+    ]
+   ]
+  }
+ ],
+ "granddad": [
+  {
+   "p": "n",
+   "zh": "爺爺、外公（口語）",
+   "ai": [
+    [
+     "My granddad taught me how to fish.",
+     "我爺爺教我釣魚。"
+    ],
+    [
+     "We visit Granddad every Sunday afternoon.",
+     "我們每個星期天下午都會去看外公。"
+    ]
+   ]
+  }
+ ],
+ "infarction": [
+  {
+   "p": "n",
+   "zh": "梗塞",
+   "ai": [
+    [
+     "The patient suffered a heart infarction last night.",
+     "那名病患昨晚心肌梗塞。"
+    ],
+    [
+     "Quick treatment can limit the damage from an infarction.",
+     "迅速治療可以減少梗塞造成的損害。"
+    ]
+   ]
+  }
+ ],
+ "lite": [
+  {
+   "p": "adj",
+   "zh": "低脂的、低熱量的、簡化的",
+   "ai": [
+    [
+     "I ordered a lite beer with my dinner.",
+     "我晚餐點了一杯低卡啤酒。"
+    ],
+    [
+     "The lite version of the app is free.",
+     "這款 app 的精簡版是免費的。"
+    ]
+   ]
+  }
+ ],
+ "pancreatitis": [
+  {
+   "p": "n",
+   "zh": "胰臟炎",
+   "ai": [
+    [
+     "Heavy drinking can lead to pancreatitis.",
+     "酗酒可能導致胰臟炎。"
+    ],
+    [
+     "He was taken to the hospital with acute pancreatitis.",
+     "他因急性胰臟炎送醫。"
+    ]
+   ]
+  }
+ ],
+ "colorectal": [
+  {
+   "p": "adj",
+   "zh": "大腸直腸的",
+   "ai": [
+    [
+     "Colorectal cancer is common in people over fifty.",
+     "大腸直腸癌常見於五十歲以上的人。"
+    ],
+    [
+     "She works as a colorectal surgeon at the hospital.",
+     "她在那間醫院擔任大腸直腸外科醫師。"
+    ]
+   ]
+  }
+ ],
+ "percentile": [
+  {
+   "p": "n",
+   "zh": "百分位數",
+   "ai": [
+    [
+     "His test score is in the 90th percentile.",
+     "他的測驗成績在第 90 百分位。"
+    ],
+    [
+     "The baby's weight is at the 50th percentile for her age.",
+     "這個寶寶的體重在同齡中位於第 50 百分位。"
+    ]
+   ]
+  }
+ ],
+ "blocker": [
+  {
+   "p": "n",
+   "zh": "阻斷物、阻斷劑",
+   "ai": [
+    [
+     "I installed an ad blocker on my browser.",
+     "我在瀏覽器裡安裝了廣告攔截程式。"
+    ],
+    [
+     "The doctor gave him a beta blocker for his heart.",
+     "醫生開了乙型阻斷劑治療他的心臟。"
+    ]
+   ]
+  }
+ ],
+ "shootout": [
+  {
+   "p": "n",
+   "zh": "槍戰",
+   "ai": [
+    [
+     "Two officers were hurt in the shootout.",
+     "兩名警員在槍戰中受傷。"
+    ],
+    [
+     "The movie ends with a long shootout in the desert.",
+     "電影以一場沙漠中的漫長槍戰收尾。"
+    ]
+   ]
+  },
+  {
+   "p": "n",
+   "zh": "（足球）PK 大戰",
+   "ai": [
+    [
+     "Italy won the match in a penalty shootout.",
+     "義大利隊在 PK 大戰中贏得比賽。"
+    ],
+    [
+     "He missed the last kick in the shootout.",
+     "他在 PK 大戰中踢失了最後一球。"
+    ]
+   ]
+  }
+ ],
+ "hopelessness": [
+  {
+   "p": "n",
+   "zh": "絕望",
+   "ai": [
+    [
+     "A feeling of hopelessness spread after the factory closed.",
+     "工廠關閉後，絕望的氣氛蔓延開來。"
+    ],
+    [
+     "Talk to someone if a sense of hopelessness does not go away.",
+     "如果絕望感一直揮之不去，請找人聊聊。"
+    ]
+   ]
+  }
+ ],
+ "pager": [
+  {
+   "p": "n",
+   "zh": "呼叫器、BB.Call",
+   "ai": [
+    [
+     "Doctors used to carry a pager at all times.",
+     "以前的醫生隨時都帶著呼叫器。"
+    ],
+    [
+     "His pager went off in the middle of dinner.",
+     "晚餐吃到一半，他的呼叫器響了。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "hark": [
+  {
+   "p": "v",
+   "zh": "傾聽（文學用語）",
+   "ai": [
+    [
+     "Hark! I hear someone at the gate.",
+     "聽！大門那裡好像有人。"
+    ],
+    [
+     "Hark to the sound of the church bells.",
+     "傾聽那教堂的鐘聲。"
+    ]
+   ]
+  }
+ ],
+ "morph": [
+  {
+   "p": "v",
+   "zh": "逐漸變成、變形",
+   "ai": [
+    [
+     "The small shop morphed into a huge company.",
+     "那間小店慢慢變成了一家大公司。"
+    ],
+    [
+     "On the screen, her face morphed into a cat's.",
+     "在螢幕上，她的臉漸漸變成一張貓臉。"
+    ]
+   ]
+  }
+ ],
+ "delightfully": [
+  {
+   "p": "adv",
+   "zh": "令人愉快地、討喜地",
+   "ai": [
+    [
+     "The evening was delightfully cool after the rain.",
+     "雨後的傍晚涼爽宜人。"
+    ],
+    [
+     "The story is delightfully simple and funny.",
+     "這個故事簡單又逗趣，十分討喜。"
+    ]
+   ]
+  }
+ ],
+ "snapper": [
+  {
+   "p": "n",
+   "zh": "鯛魚",
+   "ai": [
+    [
+     "We ordered grilled red snapper with lemon.",
+     "我們點了檸檬烤紅鯛魚。"
+    ],
+    [
+     "Fresh snapper is sold at the market every morning.",
+     "市場每天早上都有賣新鮮的鯛魚。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "chives": [
+  {
+   "p": "n",
+   "zh": "細香蔥、蝦夷蔥",
+   "ai": [
+    [
+     "Sprinkle chopped chives over the baked potato.",
+     "在烤馬鈴薯上撒些切碎的細香蔥。"
+    ],
+    [
+     "She grows chives and basil on her balcony.",
+     "她在陽台上種細香蔥和羅勒。"
+    ]
+   ]
+  }
+ ],
+ "unjustified": [
+  {
+   "p": "adj",
+   "zh": "不合理的、沒有正當理由的",
+   "ai": [
+    [
+     "Her fears turned out to be unjustified.",
+     "結果她的擔心是多餘的。"
+    ],
+    [
+     "The workers protested against the unjustified pay cuts.",
+     "員工抗議不合理的減薪。"
+    ]
+   ]
+  }
+ ],
+ "idealized": [
+  {
+   "p": "adj",
+   "zh": "理想化的",
+   "ai": [
+    [
+     "The film gives an idealized picture of country life.",
+     "這部電影呈現了理想化的鄉村生活。"
+    ],
+    [
+     "He fell in love with an idealized image of her.",
+     "他愛上的是他心中理想化的她。"
+    ]
+   ]
+  }
+ ],
+ "revitalization": [
+  {
+   "p": "n",
+   "zh": "復興、振興",
+   "ai": [
+    [
+     "The revitalization of the old harbor attracted many tourists.",
+     "舊港區振興後吸引了許多遊客。"
+    ],
+    [
+     "The mayor has a plan for downtown revitalization.",
+     "市長有一項振興市中心的計畫。"
+    ]
+   ]
+  }
+ ],
+ "caseload": [
+  {
+   "p": "n",
+   "zh": "承辦案件量",
+   "ai": [
+    [
+     "Each social worker has a heavy caseload.",
+     "每位社工的案件量都很重。"
+    ],
+    [
+     "The court hired more judges to reduce the caseload.",
+     "法院增聘法官以減輕案件負擔。"
+    ]
+   ]
+  }
+ ],
+ "intuitively": [
+  {
+   "p": "adv",
+   "zh": "憑直覺地",
+   "ai": [
+    [
+     "She intuitively knew that something was wrong.",
+     "她憑直覺知道有事情不對勁。"
+    ],
+    [
+     "Children intuitively understand how to use a touch screen.",
+     "孩子憑直覺就懂得使用觸控螢幕。"
+    ]
+   ]
+  }
+ ],
+ "virginity": [
+  {
+   "p": "n",
+   "zh": "處女（童貞）之身",
+   "ai": [
+    [
+     "In some cultures, a bride's virginity is still considered important.",
+     "在某些文化中，新娘是否為處女仍受到重視。"
+    ],
+    [
+     "The poem praises the virginity of the goddess.",
+     "那首詩歌頌女神的貞潔。"
+    ]
+   ]
+  }
+ ],
+ "concurrently": [
+  {
+   "p": "adv",
+   "zh": "同時地",
+   "ai": [
+    [
+     "The two exhibitions will run concurrently.",
+     "兩場展覽將同時舉行。"
+    ],
+    [
+     "He is taking two online courses concurrently.",
+     "他同時在修兩門線上課程。"
+    ]
+   ]
+  }
+ ],
+ "crosstalk": [
+  {
+   "p": "n",
+   "zh": "串音、串擾",
+   "ai": [
+    [
+     "Crosstalk between the wires caused errors in the data.",
+     "導線之間的串擾造成資料錯誤。"
+    ],
+    [
+     "Leave more space between the lines to reduce crosstalk.",
+     "把線距拉大一些，以減少串擾。"
+    ]
+   ]
+  }
+ ],
+ "drunkenness": [
+  {
+   "p": "n",
+   "zh": "酒醉、醉酒",
+   "ai": [
+    [
+     "He was arrested for public drunkenness.",
+     "他因在公共場所酒醉而被捕。"
+    ],
+    [
+     "Drunkenness is a common cause of fights in bars.",
+     "酒醉是酒吧打架的常見原因。"
+    ]
+   ]
+  }
+ ],
+ "jalapeno": [
+  {
+   "p": "n",
+   "zh": "墨西哥辣椒",
+   "ai": [
+    [
+     "I put some sliced jalapeno on my nachos.",
+     "我在玉米片上放了一些墨西哥辣椒片。"
+    ],
+    [
+     "This sauce is made with fresh jalapenos.",
+     "這種醬是用新鮮的墨西哥辣椒做的。"
+    ]
+   ]
+  }
+ ],
+ "celibacy": [
+  {
+   "p": "n",
+   "zh": "獨身、禁慾",
+   "ai": [
+    [
+     "Catholic priests take a vow of celibacy.",
+     "天主教神父要立誓獨身。"
+    ],
+    [
+     "He chose a life of celibacy and prayer.",
+     "他選擇了獨身和祈禱的生活。"
+    ]
+   ]
+  }
+ ],
+ "hustler": [
+  {
+   "p": "n",
+   "zh": "騙子、投機取巧的人",
+   "ai": [
+    [
+     "A hustler cheated the tourists in a card game.",
+     "一個騙子在牌局中騙了那些觀光客。"
+    ],
+    [
+     "He was known as a hustler who sold fake watches.",
+     "他是出了名會賣假錶的騙子。"
+    ]
+   ]
+  }
+ ],
+ "structurally": [
+  {
+   "p": "adv",
+   "zh": "結構上",
+   "ai": [
+    [
+     "The old bridge is still structurally sound.",
+     "那座老橋在結構上仍然很穩固。"
+    ],
+    [
+     "The two languages are structurally very different.",
+     "這兩種語言在結構上非常不同。"
+    ]
+   ]
+  }
+ ],
+ "lit": [
+  {
+   "p": "v",
+   "zh": "點燃、照亮（light 的過去式與過去分詞）",
+   "ai": [
+    [
+     "He lit a candle when the power went out.",
+     "停電時他點了一根蠟燭。"
+    ],
+    [
+     "The room was lit by a single lamp.",
+     "房間裡只有一盞燈照明。"
+    ]
+   ]
+  }
+ ],
+ "spoiled": [
+  {
+   "p": "adj",
+   "zh": "被寵壞的",
+   "ai": [
+    [
+     "The spoiled boy cries whenever he hears \"no.\"",
+     "那個被寵壞的男孩一聽到「不行」就哭。"
+    ],
+    [
+     "She acts like a spoiled child.",
+     "她表現得像個被寵壞的小孩。"
+    ]
+   ]
+  },
+  {
+   "p": "adj",
+   "zh": "（食物）腐壞的",
+   "ai": [
+    [
+     "The spoiled milk smelled terrible.",
+     "酸掉的牛奶臭死了。"
+    ],
+    [
+     "Throw away any spoiled food in the fridge.",
+     "把冰箱裡壞掉的食物都丟掉。"
+    ]
+   ]
+  }
+ ],
+ "slaying": [
+  {
+   "p": "n",
+   "zh": "殺害、謀殺",
+   "ai": [
+    [
+     "The police arrested a man in the slaying of a shop owner.",
+     "警方逮捕一名涉嫌殺害店主的男子。"
+    ],
+    [
+     "The slaying shocked the quiet town.",
+     "這起命案震驚了那座寧靜的小鎮。"
+    ]
+   ]
+  }
+ ],
+ "slider": [
+  {
+   "p": "n",
+   "zh": "滑桿、滑動控制鈕",
+   "ai": [
+    [
+     "Move the slider to the right to turn up the volume.",
+     "把滑桿往右移就能調高音量。"
+    ],
+    [
+     "Use the slider to change the brightness of the screen.",
+     "用滑桿來調整螢幕亮度。"
+    ]
+   ]
+  }
+ ],
+ "predation": [
+  {
+   "p": "n",
+   "zh": "捕食、掠食",
+   "ai": [
+    [
+     "Predation keeps the number of rabbits under control.",
+     "掠食行為讓兔子的數量維持在一定範圍。"
+    ],
+    [
+     "The birds nest on cliffs to avoid predation.",
+     "這些鳥在懸崖上築巢以避免被捕食。"
+    ]
+   ]
+  }
+ ],
+ "sworn": [
+  {
+   "p": "adj",
+   "zh": "宣誓過的",
+   "ai": [
+    [
+     "She gave a sworn statement to the police.",
+     "她向警方提出宣誓證詞。"
+    ],
+    [
+     "The judge read the sworn testimony of the witness.",
+     "法官宣讀了證人的宣誓證詞。"
+    ]
+   ]
+  },
+  {
+   "p": "adj",
+   "zh": "（敵人）不共戴天的",
+   "ai": [
+    [
+     "The two families have been sworn enemies for years.",
+     "這兩家多年來一直是死對頭。"
+    ],
+    [
+     "Cats and dogs are not always sworn enemies.",
+     "貓和狗不一定是天生的死對頭。"
+    ]
+   ]
+  }
+ ],
+ "standardization": [
+  {
+   "p": "n",
+   "zh": "標準化",
+   "ai": [
+    [
+     "Standardization makes parts easier to replace.",
+     "標準化讓零件更容易更換。"
+    ],
+    [
+     "The two countries agreed on the standardization of safety rules.",
+     "兩國同意將安全規範標準化。"
+    ]
+   ]
+  }
+ ],
+ "reassessment": [
+  {
+   "p": "n",
+   "zh": "重新評估",
+   "ai": [
+    [
+     "The accident led to a reassessment of safety rules.",
+     "這起意外促使人們重新評估安全規定。"
+    ],
+    [
+     "A careful reassessment showed that the costs were too high.",
+     "仔細重新評估後發現成本太高。"
+    ]
+   ]
+  }
+ ],
+ "dismantling": [
+  {
+   "p": "n",
+   "zh": "拆除、拆解",
+   "ai": [
+    [
+     "The dismantling of the old factory took a month.",
+     "拆除那座舊工廠花了一個月。"
+    ],
+    [
+     "Protesters demanded the dismantling of the nuclear plant.",
+     "抗議者要求拆除那座核電廠。"
+    ]
+   ]
+  }
+ ],
+ "interagency": [
+  {
+   "p": "adj",
+   "zh": "跨機關的、跨部門的",
+   "ai": [
+    [
+     "An interagency team was formed to fight the outbreak.",
+     "政府成立了跨部會小組來對抗疫情。"
+    ],
+    [
+     "The interagency meeting lasted three hours.",
+     "跨機關會議開了三個小時。"
+    ]
+   ]
+  }
+ ],
+ "categorization": [
+  {
+   "p": "n",
+   "zh": "分類、歸類",
+   "ai": [
+    [
+     "The categorization of emails can be done automatically.",
+     "電子郵件的分類可以自動完成。"
+    ],
+    [
+     "Some artists dislike the categorization of their music.",
+     "有些藝人不喜歡自己的音樂被分類。"
+    ]
+   ]
+  }
+ ],
+ "rearrangement": [
+  {
+   "p": "n",
+   "zh": "重新安排、重新排列",
+   "ai": [
+    [
+     "A small rearrangement of the furniture made the room look bigger.",
+     "稍微調整家具的位置，房間看起來就變大了。"
+    ],
+    [
+     "The delay forced a rearrangement of our schedule.",
+     "這次延誤迫使我們重新安排行程。"
+    ]
+   ]
+  }
+ ],
+ "unfairness": [
+  {
+   "p": "n",
+   "zh": "不公平",
+   "ai": [
+    [
+     "She complained about the unfairness of the decision.",
+     "她抱怨這個決定不公平。"
+    ],
+    [
+     "Students were angry at the unfairness of the exam.",
+     "學生對考試的不公平感到憤怒。"
+    ]
+   ]
+  }
+ ],
+ "superstore": [
+  {
+   "p": "n",
+   "zh": "大型賣場",
+   "ai": [
+    [
+     "A new superstore opened near the highway.",
+     "高速公路附近新開了一間大型賣場。"
+    ],
+    [
+     "We bought our washing machine at an electronics superstore.",
+     "我們的洗衣機是在電器大賣場買的。"
+    ]
+   ]
+  }
+ ],
+ "knitted": [
+  {
+   "p": "adj",
+   "zh": "針織的",
+   "ai": [
+    [
+     "Grandma gave me a knitted scarf for my birthday.",
+     "奶奶送我一條針織圍巾當生日禮物。"
+    ],
+    [
+     "He wore a gray knitted sweater.",
+     "他穿著一件灰色針織毛衣。"
+    ]
+   ]
+  }
+ ],
+ "receivership": [
+  {
+   "p": "n",
+   "zh": "破產管理、接管",
+   "ai": [
+    [
+     "The airline went into receivership last month.",
+     "那家航空公司上個月進入破產管理。"
+    ],
+    [
+     "Hundreds lost their jobs after the firm was put into receivership.",
+     "公司遭到接管後，數百人失業。"
+    ]
+   ]
+  }
+ ],
+ "coursework": [
+  {
+   "p": "n",
+   "zh": "課程作業、平時作業",
+   "ai": [
+    [
+     "Coursework counts for forty percent of the final grade.",
+     "平時作業占總成績的百分之四十。"
+    ],
+    [
+     "I have to hand in my history coursework tomorrow.",
+     "我明天得交歷史課的作業。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "evaluator": [
+  {
+   "p": "n",
+   "zh": "評估人員、評審",
+   "ai": [
+    [
+     "An outside evaluator reviewed the training program.",
+     "一位外部評估人員審查了這個訓練計畫。"
+    ],
+    [
+     "The evaluators gave the project a high score.",
+     "評審給了這個專案很高的分數。"
+    ]
+   ]
+  }
+ ],
+ "biz": [
+  {
+   "p": "n",
+   "zh": "行業、生意（business 的口語）",
+   "ai": [
+    [
+     "He has been in the music biz for twenty years.",
+     "他在音樂圈打滾二十年了。"
+    ],
+    [
+     "How's the restaurant biz these days?",
+     "最近餐飲業生意怎麼樣？"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "commercialization": [
+  {
+   "p": "n",
+   "zh": "商業化",
+   "ai": [
+    [
+     "Many people dislike the commercialization of Christmas.",
+     "很多人不喜歡聖誕節變得商業化。"
+    ],
+    [
+     "The lab is working on the commercialization of its battery.",
+     "這間實驗室正努力讓他們的電池商品化。"
+    ]
+   ]
+  }
+ ],
+ "lynching": [
+  {
+   "p": "n",
+   "zh": "私刑處死",
+   "ai": [
+    [
+     "The museum tells the history of lynching in the South.",
+     "那座博物館講述美國南方的私刑歷史。"
+    ],
+    [
+     "The new law makes lynching a federal crime.",
+     "新法將私刑列為聯邦罪行。"
+    ]
+   ]
+  }
+ ],
+ "fetish": [
+  {
+   "p": "n",
+   "zh": "迷戀、狂熱",
+   "ai": [
+    [
+     "He has a fetish for clean desks.",
+     "他對乾淨的桌面異常執著。"
+    ],
+    [
+     "The company makes a fetish of saving time.",
+     "這家公司對節省時間到了狂熱的地步。"
+    ]
+   ]
+  }
+ ],
+ "psycho": [
+  {
+   "p": "n",
+   "zh": "瘋子、神經病（口語，不禮貌）",
+   "ai": [
+    [
+     "That driver is a psycho! He nearly hit us.",
+     "那個駕駛是瘋子！他差點撞到我們。"
+    ],
+    [
+     "In the film, a psycho follows the girl home.",
+     "片中有個瘋子尾隨那女孩回家。"
+    ]
+   ]
+  }
+ ],
+ "adhd": [
+  {
+   "p": "n",
+   "zh": "注意力不足過動症",
+   "ai": [
+    [
+     "Children with ADHD may find it hard to sit still.",
+     "有注意力不足過動症的孩子可能很難安靜坐著。"
+    ],
+    [
+     "He was diagnosed with ADHD at the age of eight.",
+     "他八歲時被診斷出注意力不足過動症。"
+    ]
+   ]
+  }
+ ],
+ "reinstatement": [
+  {
+   "p": "n",
+   "zh": "復職、恢復",
+   "ai": [
+    [
+     "The workers demanded the reinstatement of their leader.",
+     "員工要求讓他們的領袖復職。"
+    ],
+    [
+     "The court ordered the teacher's immediate reinstatement.",
+     "法院下令那位老師立即復職。"
+    ]
+   ]
+  }
+ ],
+ "unanticipated": [
+  {
+   "p": "adj",
+   "zh": "未預料到的",
+   "ai": [
+    [
+     "The project was delayed by unanticipated problems.",
+     "這項計畫因為意料之外的問題而延誤。"
+    ],
+    [
+     "The policy had several unanticipated effects.",
+     "這項政策產生了幾個始料未及的影響。"
+    ]
+   ]
+  }
+ ],
+ "resettlement": [
+  {
+   "p": "n",
+   "zh": "重新安置、重新定居",
+   "ai": [
+    [
+     "The dam led to the resettlement of ten villages.",
+     "這座水壩使得十個村莊必須遷村安置。"
+    ],
+    [
+     "The agency helps refugees with resettlement.",
+     "這個機構協助難民重新安置。"
+    ]
+   ]
+  }
+ ],
+ "lent": [
+  {
+   "p": "v",
+   "zh": "借出（lend 的過去式與過去分詞）",
+   "ai": [
+    [
+     "My brother lent me his car for the weekend.",
+     "我哥把車借我用一個週末。"
+    ],
+    [
+     "She has lent the book to a classmate.",
+     "她把那本書借給同學了。"
+    ]
+   ]
+  }
+ ],
+ "prefix": [
+  {
+   "p": "n",
+   "zh": "字首、前綴",
+   "ai": [
+    [
+     "The prefix \"un-\" means \"not.\"",
+     "字首「un-」的意思是「不」。"
+    ],
+    [
+     "Add the prefix \"re-\" to \"write\" to make \"rewrite.\"",
+     "在 write 前加上字首 re-，就變成 rewrite。"
+    ]
+   ]
+  }
+ ],
+ "mri": [
+  {
+   "p": "n",
+   "zh": "核磁共振檢查",
+   "ai": [
+    [
+     "The doctor ordered an MRI of my knee.",
+     "醫生要我去做膝蓋的核磁共振檢查。"
+    ],
+    [
+     "The MRI showed no damage to the brain.",
+     "核磁共振檢查顯示腦部沒有受損。"
+    ]
+   ]
+  }
+ ],
+ "topless": [
+  {
+   "p": "adj",
+   "zh": "上空的、裸露上半身的",
+   "ai": [
+    [
+     "Topless sunbathing is allowed on some European beaches.",
+     "有些歐洲海灘允許上空日光浴。"
+    ],
+    [
+     "The magazine was criticized for printing topless photos.",
+     "那本雜誌因刊登上空照而受到批評。"
+    ]
+   ]
+  }
+ ],
+ "git": [
+  {
+   "p": "n",
+   "zh": "蠢貨、討厭鬼（英式俚語）",
+   "ai": [
+    [
+     "You stupid git! You broke my phone.",
+     "你這個笨蛋！你把我的手機弄壞了。"
+    ],
+    [
+     "He's a miserable old git who never smiles.",
+     "他是個從來不笑的討厭老頭。"
+    ]
+   ]
+  }
+ ],
+ "thong": [
+  {
+   "p": "n",
+   "zh": "丁字褲",
+   "ai": [
+    [
+     "She bought a black thong at the underwear store.",
+     "她在內衣店買了一件黑色丁字褲。"
+    ],
+    [
+     "Thongs are not allowed at the public pool.",
+     "公共泳池不准穿丁字褲。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "ethicist": [
+  {
+   "p": "n",
+   "zh": "倫理學家",
+   "ai": [
+    [
+     "The hospital asked an ethicist for advice on the case.",
+     "醫院就這個案例請教了一位倫理學家。"
+    ],
+    [
+     "Ethicists are worried about the use of AI in war.",
+     "倫理學家擔心人工智慧被用在戰爭上。"
+    ]
+   ]
+  }
+ ],
+ "pic": [
+  {
+   "p": "n",
+   "zh": "照片（picture 的口語）",
+   "ai": [
+    [
+     "Send me the pics from your trip!",
+     "把你旅行的照片傳給我！"
+    ],
+    [
+     "Nice pic! Where did you take it?",
+     "照片很讚耶！在哪裡拍的？"
+    ]
+   ]
+  }
+ ],
+ "secondment": [
+  {
+   "p": "n",
+   "zh": "暫調、借調",
+   "ai": [
+    [
+     "She is on secondment to the Tokyo office for a year.",
+     "她被借調到東京辦公室一年。"
+    ],
+    [
+     "The secondment gave him useful experience abroad.",
+     "這次借調讓他獲得寶貴的海外經驗。"
+    ]
+   ]
+  }
+ ],
+ "foodborne": [
+  {
+   "p": "adj",
+   "zh": "經由食物傳染的",
+   "ai": [
+    [
+     "Wash your hands to prevent foodborne illness.",
+     "請洗手以預防食物傳染的疾病。"
+    ],
+    [
+     "Undercooked chicken is a common cause of foodborne disease.",
+     "沒煮熟的雞肉是食源性疾病的常見原因。"
+    ]
+   ]
+  }
+ ],
+ "nuanced": [
+  {
+   "p": "adj",
+   "zh": "細膩的、有細微差別的",
+   "ai": [
+    [
+     "The actor gave a nuanced performance as the father.",
+     "那位演員細膩地詮釋了父親一角。"
+    ],
+    [
+     "We need a more nuanced view of the problem.",
+     "我們需要更細膩地看待這個問題。"
+    ]
+   ]
+  }
+ ],
+ "recklessness": [
+  {
+   "p": "n",
+   "zh": "魯莽、不顧後果",
+   "ai": [
+    [
+     "His recklessness on the road nearly killed someone.",
+     "他開車魯莽，差點害死人。"
+    ],
+    [
+     "The manager was fired for financial recklessness.",
+     "那位經理因為理財輕率而遭開除。"
+    ]
+   ]
+  }
+ ],
+ "distinctiveness": [
+  {
+   "p": "n",
+   "zh": "獨特性",
+   "ai": [
+    [
+     "The distinctiveness of her voice made her famous.",
+     "獨特的嗓音讓她成名。"
+    ],
+    [
+     "Small towns are losing their distinctiveness.",
+     "小鎮正逐漸失去自己的特色。"
+    ]
+   ]
+  }
+ ],
+ "hung": [
+  {
+   "p": "v",
+   "zh": "懸掛（hang 的過去式與過去分詞）",
+   "ai": [
+    [
+     "She hung her coat behind the door.",
+     "她把外套掛在門後。"
+    ],
+    [
+     "A large map was hung on the classroom wall.",
+     "教室牆上掛著一張大地圖。"
+    ]
+   ]
+  }
+ ],
+ "unfulfilled": [
+  {
+   "p": "adj",
+   "zh": "未實現的",
+   "ai": [
+    [
+     "He died with many unfulfilled dreams.",
+     "他帶著許多未竟的夢想離世。"
+    ],
+    [
+     "The government's promises remain unfulfilled.",
+     "政府的承諾至今仍未兌現。"
+    ]
+   ]
+  },
+  {
+   "p": "adj",
+   "zh": "不滿足的、沒有成就感的",
+   "ai": [
+    [
+     "She felt unfulfilled in her office job.",
+     "她覺得那份辦公室工作沒有成就感。"
+    ],
+    [
+     "Many rich people still feel unfulfilled.",
+     "許多有錢人依然覺得空虛。"
+    ]
+   ]
+  }
+ ],
+ "quantification": [
+  {
+   "p": "n",
+   "zh": "量化",
+   "ai": [
+    [
+     "The quantification of pain is very difficult.",
+     "要把疼痛量化非常困難。"
+    ],
+    [
+     "The study requires careful quantification of the data.",
+     "這項研究需要仔細將資料量化。"
+    ]
+   ]
+  }
+ ],
+ "supercomputer": [
+  {
+   "p": "n",
+   "zh": "超級電腦",
+   "ai": [
+    [
+     "Scientists use a supercomputer to predict the weather.",
+     "科學家用超級電腦來預測天氣。"
+    ],
+    [
+     "The new supercomputer cost over 200 million dollars.",
+     "那台新的超級電腦造價超過兩億美元。"
+    ]
+   ]
+  }
+ ],
+ "marginalization": [
+  {
+   "p": "n",
+   "zh": "邊緣化",
+   "ai": [
+    [
+     "The report discusses the marginalization of poor communities.",
+     "這份報告探討貧困社區遭邊緣化的問題。"
+    ],
+    [
+     "Lack of education can lead to social marginalization.",
+     "缺乏教育可能導致社會邊緣化。"
+    ]
+   ]
+  }
+ ],
+ "swastika": [
+  {
+   "p": "n",
+   "zh": "卐字、納粹十字標誌",
+   "ai": [
+    [
+     "Someone painted a swastika on the wall of the school.",
+     "有人在學校牆上畫了納粹標誌。"
+    ],
+    [
+     "The swastika was an ancient symbol of good luck in Asia.",
+     "卐字在亞洲是代表吉祥的古老符號。"
+    ]
+   ]
+  }
+ ],
+ "deregulate": [
+  {
+   "p": "v",
+   "zh": "解除管制、鬆綁",
+   "ai": [
+    [
+     "The government decided to deregulate the energy market.",
+     "政府決定解除能源市場的管制。"
+    ],
+    [
+     "Prices fell after airlines were deregulated.",
+     "航空業鬆綁後，票價下降了。"
+    ]
+   ]
+  }
+ ],
+ "marginalized": [
+  {
+   "p": "adj",
+   "zh": "被邊緣化的",
+   "ai": [
+    [
+     "The charity supports marginalized young people.",
+     "這個慈善團體支持被邊緣化的年輕人。"
+    ],
+    [
+     "Marginalized groups often have no voice in politics.",
+     "弱勢邊緣群體在政治上往往沒有發聲的機會。"
+    ]
+   ]
+  }
+ ],
+ "spilled": [
+  {
+   "p": "adj",
+   "zh": "灑出來的",
+   "ai": [
+    [
+     "He cleaned up the spilled coffee with a towel.",
+     "他用毛巾把灑出來的咖啡擦乾淨。"
+    ],
+    [
+     "Be careful of the spilled oil on the kitchen floor.",
+     "小心廚房地板上灑出來的油。"
+    ]
+   ]
+  }
+ ],
+ "criminally": [
+  {
+   "p": "adv",
+   "zh": "刑事上、在犯罪方面",
+   "ai": [
+    [
+     "The company was held criminally responsible for the deaths.",
+     "那家公司被判須為死亡事件負刑事責任。"
+    ],
+    [
+     "The court found him criminally insane.",
+     "法院判定他犯案時精神失常。"
+    ]
+   ]
+  }
+ ],
+ "layup": [
+  {
+   "p": "n",
+   "zh": "（籃球）上籃",
+   "ai": [
+    [
+     "He made an easy layup to win the game.",
+     "他輕鬆上籃，贏得比賽。"
+    ],
+    [
+     "The coach makes us practice layups every day.",
+     "教練要我們每天練習上籃。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "slain": [
+  {
+   "p": "adj",
+   "zh": "遭殺害的",
+   "ai": [
+    [
+     "Hundreds attended the funeral of the slain officer.",
+     "數百人出席了那名殉職警員的喪禮。"
+    ],
+    [
+     "The slain soldiers were honored by the whole nation.",
+     "全國向陣亡的士兵致敬。"
+    ]
+   ]
+  }
+ ],
+ "promiscuous": [
+  {
+   "p": "adj",
+   "zh": "濫交的、性關係隨便的",
+   "ai": [
+    [
+     "The report warns young people about the risks of promiscuous behavior.",
+     "這份報告警告年輕人濫交行為的風險。"
+    ],
+    [
+     "The main character is a promiscuous artist in Paris.",
+     "主角是一位在巴黎的風流藝術家。"
+    ]
+   ]
+  }
+ ],
+ "dopamine": [
+  {
+   "p": "n",
+   "zh": "多巴胺",
+   "ai": [
+    [
+     "Eating chocolate can increase dopamine in the brain.",
+     "吃巧克力能增加腦中的多巴胺。"
+    ],
+    [
+     "Low levels of dopamine are linked to Parkinson's disease.",
+     "多巴胺不足與帕金森氏症有關。"
+    ]
+   ]
+  }
+ ],
+ "analyser": [
+  {
+   "p": "n",
+   "zh": "分析儀、分析師（英式拼法）",
+   "ai": [
+    [
+     "The lab bought a new blood analyser.",
+     "實驗室買了一台新的血液分析儀。"
+    ],
+    [
+     "Connect the analyser to the computer first.",
+     "請先把分析儀接到電腦上。"
+    ]
+   ]
+  }
+ ],
+ "expo": [
+  {
+   "p": "n",
+   "zh": "博覽會、展覽會",
+   "ai": [
+    [
+     "We visited a technology expo in Taipei.",
+     "我們去看了台北的一場科技展。"
+    ],
+    [
+     "Japan hosted the World Expo in 2025.",
+     "日本在 2025 年舉辦了世界博覽會。"
+    ]
+   ]
+  }
+ ],
+ "discriminant": [
+  {
+   "p": "n",
+   "zh": "判別式",
+   "ai": [
+    [
+     "If the discriminant is negative, the equation has no real roots.",
+     "如果判別式是負的，方程式就沒有實根。"
+    ],
+    [
+     "First, calculate the discriminant of the equation.",
+     "首先，算出這個方程式的判別式。"
+    ]
+   ]
+  }
+ ],
+ "hardline": [
+  {
+   "p": "adj",
+   "zh": "強硬派的",
+   "ai": [
+    [
+     "The president took a hardline position on immigration.",
+     "總統在移民問題上採取強硬立場。"
+    ],
+    [
+     "Hardline members of the party rejected the deal.",
+     "黨內的強硬派成員拒絕了這項協議。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "iphone": [
+  {
+   "p": "n",
+   "zh": "蘋果手機",
+   "ai": [
+    [
+     "I dropped my iPhone and the screen cracked.",
+     "我的 iPhone 摔到地上，螢幕裂了。"
+    ],
+    [
+     "Can I charge my iPhone here?",
+     "我可以在這裡幫 iPhone 充電嗎？"
+    ]
+   ]
+  }
+ ],
+ "unregistered": [
+  {
+   "p": "adj",
+   "zh": "未登記的、未註冊的",
+   "ai": [
+    [
+     "It is illegal to drive an unregistered car.",
+     "駕駛未登記的車輛是違法的。"
+    ],
+    [
+     "The police found several unregistered guns in his house.",
+     "警方在他家找到好幾把未登記的槍枝。"
+    ]
+   ]
+  }
+ ],
+ "blended": [
+  {
+   "p": "adj",
+   "zh": "混合的",
+   "ai": [
+    [
+     "Blended learning combines online and classroom lessons.",
+     "混成學習結合了線上課程與課堂教學。"
+    ],
+    [
+     "She drinks a blended fruit drink every morning.",
+     "她每天早上都喝一杯綜合果汁。"
+    ]
+   ]
+  },
+  {
+   "p": "adj",
+   "zh": "（家庭）再婚重組的",
+   "ai": [
+    [
+     "They are a blended family with four children.",
+     "他們是有四個孩子的重組家庭。"
+    ],
+    [
+     "Life in a blended family can be challenging at first.",
+     "重組家庭的生活一開始可能不容易適應。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "jihadist": [
+  {
+   "p": "n",
+   "zh": "伊斯蘭聖戰士",
+   "ai": [
+    [
+     "Security forces captured a jihadist leader.",
+     "安全部隊逮捕了一名聖戰組織首領。"
+    ],
+    [
+     "The attack was carried out by jihadists.",
+     "這起攻擊是聖戰士發動的。"
+    ]
+   ]
+  }
+ ],
+ "cropland": [
+  {
+   "p": "n",
+   "zh": "耕地、農地",
+   "ai": [
+    [
+     "The flood destroyed thousands of acres of cropland.",
+     "洪水毀掉了數千英畝的農地。"
+    ],
+    [
+     "Forests are being cut down to create cropland.",
+     "森林正遭砍伐以開闢耕地。"
+    ]
+   ]
+  }
+ ],
+ "delusional": [
+  {
+   "p": "adj",
+   "zh": "妄想的、不切實際的",
+   "ai": [
+    [
+     "He's delusional if he thinks he can win.",
+     "他要是以為自己會贏，那真是異想天開。"
+    ],
+    [
+     "The patient became confused and delusional.",
+     "那名病患變得神智不清，還出現妄想。"
+    ]
+   ]
+  }
+ ],
+ "waveform": [
+  {
+   "p": "n",
+   "zh": "波形",
+   "ai": [
+    [
+     "The waveform of the signal appears on the screen.",
+     "訊號的波形會顯示在螢幕上。"
+    ],
+    [
+     "The engineer checked the waveform to find the error.",
+     "工程師檢查波形來找出錯誤。"
+    ]
+   ]
+  }
+ ],
+ "thingy": [
+  {
+   "p": "n",
+   "zh": "那個東西（口語，想不起名稱時用）",
+   "ai": [
+    [
+     "Pass me that thingy next to the remote.",
+     "把遙控器旁邊那個東西遞給我。"
+    ],
+    [
+     "What do you call the little thingy that opens bottles?",
+     "那個用來開瓶子的小東西叫什麼？"
+    ]
+   ]
+  }
+ ],
+ "unpredictability": [
+  {
+   "p": "n",
+   "zh": "不可預測性",
+   "ai": [
+    [
+     "The unpredictability of the weather makes farming hard.",
+     "天氣變化莫測，讓農業很辛苦。"
+    ],
+    [
+     "I love the unpredictability of live sports.",
+     "我喜歡現場運動賽事的難以預料。"
+    ]
+   ]
+  }
+ ],
+ "ppm": [
+  {
+   "p": "n",
+   "zh": "百萬分率",
+   "ai": [
+    [
+     "The water contains less than 1 ppm of lead.",
+     "這些水的含鉛量低於 1 ppm。"
+    ],
+    [
+     "Carbon dioxide in the air has passed 420 ppm.",
+     "空氣中的二氧化碳濃度已超過 420 ppm。"
+    ]
+   ]
+  }
+ ],
+ "rollover": [
+  {
+   "p": "n",
+   "zh": "（車輛）翻覆",
+   "ai": [
+    [
+     "Three people were hurt in a rollover on the highway.",
+     "高速公路上一起翻車事故造成三人受傷。"
+    ],
+    [
+     "Tall vehicles have a higher risk of rollover.",
+     "車身較高的車輛翻覆風險比較大。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "connectedness": [
+  {
+   "p": "n",
+   "zh": "連結感、關聯性",
+   "ai": [
+    [
+     "Volunteering gives people a sense of connectedness.",
+     "當志工讓人感受到與他人的連結。"
+    ],
+    [
+     "The book explores our connectedness with nature.",
+     "這本書探討人與大自然的關聯。"
+    ]
+   ]
+  }
+ ],
+ "toolkit": [
+  {
+   "p": "n",
+   "zh": "工具包、工具組",
+   "ai": [
+    [
+     "Keep a small toolkit in your car.",
+     "在車上放一個小工具包吧。"
+    ],
+    [
+     "The website offers a free toolkit for teachers.",
+     "這個網站提供老師免費的教學資源包。"
+    ]
+   ]
+  }
+ ],
+ "coli": [
+  {
+   "p": "n",
+   "zh": "大腸桿菌（E. coli）",
+   "ai": [
+    [
+     "E. coli was found in the drinking water.",
+     "飲用水中發現了大腸桿菌。"
+    ],
+    [
+     "Cook beef well to kill E. coli.",
+     "牛肉要煮熟才能殺死大腸桿菌。"
+    ]
+   ]
+  }
+ ],
+ "libido": [
+  {
+   "p": "n",
+   "zh": "性慾",
+   "ai": [
+    [
+     "Stress can lower a person's libido.",
+     "壓力可能會降低性慾。"
+    ],
+    [
+     "Some drugs have an effect on libido.",
+     "有些藥物會影響性慾。"
+    ]
+   ]
+  }
+ ],
+ "labeling": [
+  {
+   "p": "n",
+   "zh": "標示、貼標籤",
+   "ai": [
+    [
+     "Clear food labeling helps people with allergies.",
+     "清楚的食品標示對過敏的人很有幫助。"
+    ],
+    [
+     "The labeling on this bottle is hard to read.",
+     "這個瓶子上的標示很難看清楚。"
+    ]
+   ]
+  }
+ ],
+ "photovoltaic": [
+  {
+   "p": "adj",
+   "zh": "太陽光電的",
+   "ai": [
+    [
+     "Photovoltaic panels cover the roof of the school.",
+     "學校屋頂鋪滿了太陽能光電板。"
+    ],
+    [
+     "The price of photovoltaic cells keeps falling.",
+     "太陽能電池的價格持續下降。"
+    ]
+   ]
+  }
+ ],
+ "puke": [
+  {
+   "p": "v",
+   "zh": "吐、嘔吐（口語，不雅）",
+   "ai": [
+    [
+     "The baby puked all over my shirt.",
+     "寶寶吐得我整件襯衫都是。"
+    ],
+    [
+     "I feel like I'm going to puke.",
+     "我覺得我快吐了。"
+    ]
+   ]
+  },
+  {
+   "p": "n",
+   "zh": "嘔吐物（口語，不雅）",
+   "ai": [
+    [
+     "There was puke on the back seat of the taxi.",
+     "計程車後座有嘔吐物。"
+    ],
+    [
+     "He had to clean the dog's puke off the carpet.",
+     "他得把地毯上狗的嘔吐物清乾淨。"
+    ]
+   ]
+  }
+ ],
+ "floodwaters": [
+  {
+   "p": "n",
+   "zh": "洪水",
+   "ai": [
+    [
+     "The floodwaters carried away several cars.",
+     "洪水沖走了好幾輛車。"
+    ],
+    [
+     "It took a week for the floodwaters to go down.",
+     "洪水過了一個星期才退去。"
+    ]
+   ]
+  }
+ ],
+ "transgenic": [
+  {
+   "p": "adj",
+   "zh": "基因轉殖的",
+   "ai": [
+    [
+     "Transgenic crops can resist certain insects.",
+     "基因轉殖作物能抵抗某些昆蟲。"
+    ],
+    [
+     "Scientists used transgenic mice in the experiment.",
+     "科學家在實驗中使用基因轉殖鼠。"
+    ]
+   ]
+  }
+ ],
+ "lewd": [
+  {
+   "p": "adj",
+   "zh": "猥褻的、下流的",
+   "ai": [
+    [
+     "He was fired for making lewd remarks to coworkers.",
+     "他因為對同事說下流的話而被開除。"
+    ],
+    [
+     "The man was arrested for lewd behavior in a park.",
+     "那名男子因在公園做出猥褻行為而被捕。"
+    ]
+   ]
+  }
+ ],
+ "navigational": [
+  {
+   "p": "adj",
+   "zh": "導航的",
+   "ai": [
+    [
+     "The ship's navigational equipment stopped working.",
+     "那艘船的導航設備故障了。"
+    ],
+    [
+     "Birds use the sun as a navigational aid.",
+     "鳥類利用太陽來輔助導航。"
+    ]
+   ]
+  }
+ ],
+ "subunit": [
+  {
+   "p": "n",
+   "zh": "子單元、次單位",
+   "ai": [
+    [
+     "The protein is made of four subunits.",
+     "這種蛋白質由四個次單位組成。"
+    ],
+    [
+     "Each subunit of the army has its own leader.",
+     "軍隊的每個子單位都有自己的指揮官。"
+    ]
+   ]
+  }
+ ],
+ "allele": [
+  {
+   "p": "n",
+   "zh": "等位基因",
+   "ai": [
+    [
+     "The child received one allele from each parent.",
+     "那個孩子從父母身上各得到一個等位基因。"
+    ],
+    [
+     "This allele increases the risk of heart disease.",
+     "這個等位基因會增加罹患心臟病的風險。"
+    ]
+   ]
+  }
+ ],
+ "ventricular": [
+  {
+   "p": "adj",
+   "zh": "心室的",
+   "ai": [
+    [
+     "Ventricular fibrillation can cause sudden death.",
+     "心室顫動可能導致猝死。"
+    ],
+    [
+     "The scan showed a ventricular problem in his heart.",
+     "掃描顯示他的心臟有心室方面的問題。"
+    ]
+   ]
+  }
+ ],
+ "workgroup": [
+  {
+   "p": "n",
+   "zh": "工作小組",
+   "ai": [
+    [
+     "A workgroup was set up to solve the problem.",
+     "公司成立了一個工作小組來解決這個問題。"
+    ],
+    [
+     "Each workgroup must present its ideas on Monday.",
+     "每個工作小組星期一都要報告自己的構想。"
+    ]
+   ]
+  }
+ ],
+ "misperception": [
+  {
+   "p": "n",
+   "zh": "誤解、錯誤認知",
+   "ai": [
+    [
+     "It is a common misperception that bats are blind.",
+     "很多人誤以為蝙蝠是瞎的。"
+    ],
+    [
+     "The campaign aims to correct misperceptions about the disease.",
+     "這項活動旨在導正大眾對這種疾病的錯誤認知。"
+    ]
+   ]
+  }
+ ],
+ "magnum": [
+  {
+   "p": "n",
+   "zh": "（1.5 公升裝的）大酒瓶",
+   "ai": [
+    [
+     "They opened a magnum of champagne to celebrate.",
+     "他們開了一大瓶香檳來慶祝。"
+    ],
+    [
+     "A magnum holds twice as much as a normal bottle.",
+     "大酒瓶的容量是一般酒瓶的兩倍。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "souffle": [
+  {
+   "p": "n",
+   "zh": "舒芙蕾",
+   "ai": [
+    [
+     "The chocolate souffle must be served immediately.",
+     "巧克力舒芙蕾必須立刻上桌。"
+    ],
+    [
+     "My souffle fell as soon as I opened the oven.",
+     "我一打開烤箱，舒芙蕾就塌了。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "hybridization": [
+  {
+   "p": "n",
+   "zh": "雜交、混種",
+   "ai": [
+    [
+     "This rice was created by hybridization.",
+     "這種稻米是雜交培育出來的。"
+    ],
+    [
+     "Hybridization between wolves and dogs sometimes happens in nature.",
+     "狼和狗雜交的情況偶爾會在自然界發生。"
+    ]
+   ]
+  }
+ ],
+ "genomic": [
+  {
+   "p": "adj",
+   "zh": "基因體的",
+   "ai": [
+    [
+     "Genomic research may lead to new cancer treatments.",
+     "基因體研究可能帶來新的癌症療法。"
+    ],
+    [
+     "The team compared genomic data from two species.",
+     "團隊比較了兩個物種的基因體資料。"
+    ]
+   ]
+  }
+ ],
+ "operand": [
+  {
+   "p": "n",
+   "zh": "運算元",
+   "ai": [
+    [
+     "In \"3 + 5,\" the numbers 3 and 5 are the operands.",
+     "在「3 + 5」中，數字 3 和 5 就是運算元。"
+    ],
+    [
+     "The instruction needs two operands.",
+     "這個指令需要兩個運算元。"
+    ]
+   ]
+  }
+ ],
+ "subcategory": [
+  {
+   "p": "n",
+   "zh": "子類別",
+   "ai": [
+    [
+     "Sneakers are a subcategory of shoes.",
+     "球鞋是鞋類底下的一個子類別。"
+    ],
+    [
+     "Each subcategory has its own page on the website.",
+     "網站上每個子類別都有自己的頁面。"
+    ]
+   ]
+  }
+ ],
+ "shaved": [
+  {
+   "p": "adj",
+   "zh": "剃過的、刮成薄片的",
+   "ai": [
+    [
+     "The soldier had a shaved head.",
+     "那名士兵剃了光頭。"
+    ],
+    [
+     "We ate shaved ice with mango on a hot day.",
+     "大熱天裡我們吃了芒果刨冰。"
+    ]
+   ]
+  }
+ ],
+ "unabashedly": [
+  {
+   "p": "adv",
+   "zh": "毫不掩飾地、不害臊地",
+   "ai": [
+    [
+     "She is unabashedly proud of her small hometown.",
+     "她毫不掩飾對自己小小家鄉的驕傲。"
+    ],
+    [
+     "The movie is unabashedly romantic.",
+     "這部電影毫不掩飾地走浪漫路線。"
+    ]
+   ]
+  }
+ ],
+ "microbiologist": [
+  {
+   "p": "n",
+   "zh": "微生物學家",
+   "ai": [
+    [
+     "The microbiologist studies bacteria found in the deep sea.",
+     "那位微生物學家研究深海中的細菌。"
+    ],
+    [
+     "Her dream is to become a microbiologist.",
+     "她的夢想是成為微生物學家。"
+    ]
+   ]
+  }
+ ],
+ "multipurpose": [
+  {
+   "p": "adj",
+   "zh": "多用途的",
+   "ai": [
+    [
+     "The school built a new multipurpose hall.",
+     "學校蓋了一座新的多功能禮堂。"
+    ],
+    [
+     "This multipurpose tool has a knife and a can opener.",
+     "這個多用途工具附有刀子和開罐器。"
+    ]
+   ]
+  }
+ ],
+ "tenured": [
+  {
+   "p": "adj",
+   "zh": "享有終身職的",
+   "ai": [
+    [
+     "She became a tenured professor at the age of 35.",
+     "她 35 歲就成為終身職教授。"
+    ],
+    [
+     "It is very difficult to fire a tenured teacher.",
+     "要解聘有終身職的老師非常困難。"
+    ]
+   ]
+  }
+ ],
+ "autopilot": [
+  {
+   "p": "n",
+   "zh": "自動駕駛",
+   "ai": [
+    [
+     "The pilot switched to autopilot after takeoff.",
+     "起飛後，機長切換到自動駕駛。"
+    ],
+    [
+     "I was so tired that I did my work on autopilot.",
+     "我累到只是憑慣性在做事。"
+    ]
+   ]
+  }
+ ],
+ "fart": [
+  {
+   "p": "v",
+   "zh": "放屁（有點粗俗）",
+   "ai": [
+    [
+     "Someone farted in the elevator.",
+     "有人在電梯裡放屁。"
+    ],
+    [
+     "Beans make me fart.",
+     "吃豆子會讓我一直放屁。"
+    ]
+   ]
+  },
+  {
+   "p": "n",
+   "zh": "屁（有點粗俗）",
+   "ai": [
+    [
+     "The boys laughed at the loud fart.",
+     "男孩們聽到那聲響屁都笑了。"
+    ],
+    [
+     "That fart smells terrible!",
+     "那個屁臭死了！"
+    ]
+   ]
+  }
+ ],
+ "amphetamine": [
+  {
+   "p": "n",
+   "zh": "安非他命",
+   "ai": [
+    [
+     "Amphetamine use can cause serious heart problems.",
+     "使用安非他命可能造成嚴重的心臟問題。"
+    ],
+    [
+     "The athlete tested positive for amphetamines.",
+     "那名運動員的安非他命檢驗呈陽性。"
+    ]
+   ]
+  }
+ ],
+ "songwriting": [
+  {
+   "p": "n",
+   "zh": "歌曲創作",
+   "ai": [
+    [
+     "She won an award for her songwriting.",
+     "她的歌曲創作得了獎。"
+    ],
+    [
+     "He took a songwriting class at college.",
+     "他在大學修過歌曲創作課。"
+    ]
+   ]
+  }
+ ],
+ "folic": [
+  {
+   "p": "adj",
+   "zh": "葉酸的（folic acid 葉酸）",
+   "ai": [
+    [
+     "Pregnant women are often told to take folic acid.",
+     "孕婦常被建議服用葉酸。"
+    ],
+    [
+     "Spinach is rich in folic acid.",
+     "菠菜富含葉酸。"
+    ]
+   ]
+  }
+ ],
+ "skinless": [
+  {
+   "p": "adj",
+   "zh": "去皮的",
+   "ai": [
+    [
+     "Skinless chicken breast is low in fat.",
+     "去皮雞胸肉脂肪含量低。"
+    ],
+    [
+     "The recipe uses four skinless salmon fillets.",
+     "這份食譜要用四片去皮鮭魚排。"
+    ]
+   ]
+  }
+ ],
+ "generalizability": [
+  {
+   "p": "n",
+   "zh": "可推廣性、普遍適用性",
+   "ai": [
+    [
+     "The small sample limits the generalizability of the study.",
+     "樣本太小，限制了這項研究的普遍適用性。"
+    ],
+    [
+     "More tests are needed to prove the generalizability of the results.",
+     "需要更多測試才能證明結果可以推廣。"
+    ]
+   ]
+  }
+ ],
+ "winemaker": [
+  {
+   "p": "n",
+   "zh": "釀酒師、葡萄酒生產者",
+   "ai": [
+    [
+     "The winemaker showed us around the vineyard.",
+     "那位釀酒師帶我們參觀葡萄園。"
+    ],
+    [
+     "Local winemakers had a good year.",
+     "當地的葡萄酒業者今年收成很好。"
+    ]
+   ]
+  }
+ ],
+ "criminalize": [
+  {
+   "p": "v",
+   "zh": "將…列為犯罪",
+   "ai": [
+    [
+     "The new law criminalizes the sale of fake medicine.",
+     "新法將販售假藥列為犯罪。"
+    ],
+    [
+     "Critics say the policy will criminalize the poor.",
+     "批評者說這項政策會把窮人變成罪犯。"
+    ]
+   ]
+  }
+ ],
+ "rebuilt": [
+  {
+   "p": "v",
+   "zh": "重建（rebuild 的過去式與過去分詞）",
+   "ai": [
+    [
+     "The village was rebuilt after the earthquake.",
+     "那個村莊在地震後重建了。"
+    ],
+    [
+     "He rebuilt the old engine by himself.",
+     "他自己把那顆老引擎重新組裝好。"
+    ]
+   ]
+  }
+ ],
+ "impeccably": [
+  {
+   "p": "adv",
+   "zh": "無懈可擊地",
+   "ai": [
+    [
+     "He is always impeccably dressed.",
+     "他的穿著總是無懈可擊。"
+    ],
+    [
+     "The children behaved impeccably during the ceremony.",
+     "孩子們在典禮上表現得非常得體。"
+    ]
+   ]
+  }
+ ],
+ "spatially": [
+  {
+   "p": "adv",
+   "zh": "空間上",
+   "ai": [
+    [
+     "The two areas are spatially separated by a river.",
+     "這兩個區域在空間上被一條河隔開。"
+    ],
+    [
+     "Some people think spatially rather than in words.",
+     "有些人用空間來思考，而不是用文字。"
+    ]
+   ]
+  }
+ ],
+ "unusable": [
+  {
+   "p": "adj",
+   "zh": "不能使用的",
+   "ai": [
+    [
+     "The flood left the road unusable.",
+     "洪水過後，那條路無法通行。"
+    ],
+    [
+     "The old software is unusable on new computers.",
+     "那套舊軟體在新電腦上不能用。"
+    ]
+   ]
+  }
+ ],
+ "smouldering": [
+  {
+   "p": "adj",
+   "zh": "悶燒的（英式拼法）",
+   "ai": [
+    [
+     "A smouldering cigarette started the fire.",
+     "一根還在悶燒的香菸引發了這場火災。"
+    ],
+    [
+     "Firefighters stayed to watch the smouldering ruins.",
+     "消防員留守觀察悶燒中的廢墟。"
+    ]
+   ]
+  }
+ ],
+ "headliner": [
+  {
+   "p": "n",
+   "zh": "（表演的）主秀、壓軸藝人",
+   "ai": [
+    [
+     "The headliner did not come on stage until ten o'clock.",
+     "壓軸藝人到十點才上台。"
+    ],
+    [
+     "She will be the headliner at this year's festival.",
+     "她將擔任今年音樂節的主秀。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "sought": [
+  {
+   "p": "v",
+   "zh": "尋求（seek 的過去式與過去分詞）",
+   "ai": [
+    [
+     "He sought advice from his teacher.",
+     "他向老師尋求建議。"
+    ],
+    [
+     "Thousands of refugees sought safety across the border.",
+     "數千名難民越過邊境尋求安全。"
+    ]
+   ]
+  }
+ ],
+ "methadone": [
+  {
+   "p": "n",
+   "zh": "美沙冬（戒毒用藥）",
+   "ai": [
+    [
+     "The clinic gives methadone to heroin addicts.",
+     "這間診所提供美沙冬給海洛因成癮者。"
+    ],
+    [
+     "He has been on methadone for two years.",
+     "他已經服用美沙冬兩年了。"
+    ]
+   ]
+  }
+ ],
+ "laid": [
+  {
+   "p": "v",
+   "zh": "放置、鋪設（lay 的過去式與過去分詞）",
+   "ai": [
+    [
+     "She laid the baby gently on the bed.",
+     "她輕輕地把寶寶放在床上。"
+    ],
+    [
+     "Workers laid new pipes under the street.",
+     "工人在街道下方鋪設了新的管線。"
+    ]
+   ]
+  },
+  {
+   "p": "v",
+   "zh": "下（蛋）（lay 的過去式與過去分詞）",
+   "ai": [
+    [
+     "The hen laid two eggs this morning.",
+     "母雞今天早上下了兩顆蛋。"
+    ],
+    [
+     "The turtle has laid its eggs in the sand.",
+     "那隻海龜已經把蛋產在沙裡了。"
+    ]
+   ]
+  }
+ ],
+ "undamaged": [
+  {
+   "p": "adj",
+   "zh": "完好的、未受損的",
+   "ai": [
+    [
+     "The package arrived late but undamaged.",
+     "包裹晚到，但完好無損。"
+    ],
+    [
+     "Luckily, our house was undamaged by the storm.",
+     "幸好我們家沒有在暴風雨中受損。"
+    ]
+   ]
+  }
+ ],
+ "ahold": [
+  {
+   "p": "n",
+   "zh": "抓住；聯絡上（get ahold of）",
+   "ai": [
+    [
+     "I tried to get ahold of you all morning.",
+     "我整個早上都在試著聯絡你。"
+    ],
+    [
+     "Grab ahold of the rope and don't let go.",
+     "抓緊繩子，不要放手。"
+    ]
+   ]
+  }
+ ],
+ "unsubstantiated": [
+  {
+   "p": "adj",
+   "zh": "未經證實的",
+   "ai": [
+    [
+     "The paper printed unsubstantiated rumors about the singer.",
+     "那家報紙刊登了關於那位歌手的不實傳聞。"
+    ],
+    [
+     "These claims are completely unsubstantiated.",
+     "這些說法完全沒有證據。"
+    ]
+   ]
+  }
+ ],
+ "metaphoric": [
+  {
+   "p": "adj",
+   "zh": "隱喻的、比喻的",
+   "ai": [
+    [
+     "The word \"cold\" has a metaphoric meaning here.",
+     "「冷」這個字在這裡有比喻的意思。"
+    ],
+    [
+     "Her poems are full of metaphoric language.",
+     "她的詩充滿隱喻的語言。"
+    ]
+   ]
+  }
+ ],
+ "overseen": [
+  {
+   "p": "v",
+   "zh": "監督（oversee 的過去分詞）",
+   "ai": [
+    [
+     "The project was overseen by an experienced engineer.",
+     "這項工程由一位經驗豐富的工程師監督。"
+    ],
+    [
+     "The election will be overseen by the United Nations.",
+     "這次選舉將由聯合國監督。"
+    ]
+   ]
+  }
+ ],
+ "unreported": [
+  {
+   "p": "adj",
+   "zh": "未通報的、未被報導的",
+   "ai": [
+    [
+     "Many crimes in this area go unreported.",
+     "這一帶有許多犯罪都沒有報案。"
+    ],
+    [
+     "He had to pay tax on his unreported income.",
+     "他必須為漏報的收入補稅。"
+    ]
+   ]
+  }
+ ],
+ "airbag": [
+  {
+   "p": "n",
+   "zh": "安全氣囊",
+   "ai": [
+    [
+     "The airbag saved the driver's life.",
+     "安全氣囊救了駕駛一命。"
+    ],
+    [
+     "All new cars must have airbags.",
+     "所有新車都必須配備安全氣囊。"
+    ]
+   ]
+  }
+ ],
+ "amphitheatre": [
+  {
+   "p": "n",
+   "zh": "圓形劇場（英式拼法）",
+   "ai": [
+    [
+     "The concert was held in an ancient Roman amphitheatre.",
+     "音樂會在一座古羅馬圓形劇場舉行。"
+    ],
+    [
+     "The amphitheatre can seat five thousand people.",
+     "這座圓形劇場可容納五千人。"
+    ]
+   ]
+  }
+ ],
+ "pusher": [
+  {
+   "p": "n",
+   "zh": "毒販",
+   "ai": [
+    [
+     "The pusher was arrested outside the school.",
+     "那名毒販在校外被捕。"
+    ],
+    [
+     "Police are trying to keep drug pushers off the streets.",
+     "警方努力掃蕩街頭毒販。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "holographic": [
+  {
+   "p": "adj",
+   "zh": "全像的、立體投影的",
+   "ai": [
+    [
+     "The card has a holographic picture on the back.",
+     "這張卡片背面有立體全像圖案。"
+    ],
+    [
+     "The museum uses holographic images to bring dinosaurs to life.",
+     "博物館用立體投影讓恐龍栩栩如生。"
+    ]
+   ]
+  }
+ ],
+ "biofuel": [
+  {
+   "p": "n",
+   "zh": "生質燃料",
+   "ai": [
+    [
+     "Corn can be turned into biofuel.",
+     "玉米可以製成生質燃料。"
+    ],
+    [
+     "The airline tested biofuel on a short flight.",
+     "那家航空公司在一趟短程航班上測試生質燃料。"
+    ]
+   ]
+  }
+ ],
+ "pow": [
+  {
+   "p": "n",
+   "zh": "戰俘",
+   "ai": [
+    [
+     "His grandfather was a POW during World War II.",
+     "他爺爺在二次大戰期間當過戰俘。"
+    ],
+    [
+     "The two sides agreed to exchange POWs.",
+     "雙方同意交換戰俘。"
+    ]
+   ]
+  }
+ ],
+ "cuss": [
+  {
+   "p": "v",
+   "zh": "咒罵、罵髒話（美式口語）",
+   "ai": [
+    [
+     "My mom gets angry when I cuss.",
+     "我一罵髒話，我媽就會生氣。"
+    ],
+    [
+     "He cussed at the driver who cut him off.",
+     "他對超他車的駕駛破口大罵。"
+    ]
+   ]
+  }
+ ],
+ "pervert": [
+  {
+   "p": "n",
+   "zh": "變態（罵人的話）",
+   "ai": [
+    [
+     "A pervert was taking photos of women on the train.",
+     "有個變態在火車上偷拍女性。"
+    ],
+    [
+     "She called the man a pervert and shouted for help.",
+     "她罵那個男人變態，並大聲呼救。"
+    ]
+   ]
+  },
+  {
+   "p": "v",
+   "zh": "扭曲、使墮落",
+   "ai": [
+    [
+     "They tried to pervert the course of justice.",
+     "他們企圖妨害司法公正。"
+    ],
+    [
+     "Money has perverted the spirit of the sport.",
+     "金錢扭曲了這項運動的精神。"
+    ]
+   ]
+  }
+ ],
+ "gunship": [
+  {
+   "p": "n",
+   "zh": "武裝直升機、砲艇機",
+   "ai": [
+    [
+     "Two gunships attacked the enemy base at dawn.",
+     "兩架武裝直升機在黎明時攻擊敵軍基地。"
+    ],
+    [
+     "The soldiers called for support from a gunship.",
+     "士兵們請求武裝直升機支援。"
+    ]
+   ]
+  }
+ ],
+ "darkening": [
+  {
+   "p": "adj",
+   "zh": "逐漸變暗的",
+   "ai": [
+    [
+     "We walked home under a darkening sky.",
+     "我們在漸暗的天空下走路回家。"
+    ],
+    [
+     "Darkening clouds told us a storm was coming.",
+     "越來越暗的雲告訴我們暴風雨要來了。"
+    ]
+   ]
+  }
+ ],
+ "marbled": [
+  {
+   "p": "adj",
+   "zh": "有大理石花紋的、有油花的",
+   "ai": [
+    [
+     "Marbled beef is soft and full of flavor.",
+     "油花豐富的牛肉軟嫩又美味。"
+    ],
+    [
+     "The notebook has a marbled cover.",
+     "那本筆記本的封面有大理石花紋。"
+    ]
+   ]
+  }
+ ],
+ "indebtedness": [
+  {
+   "p": "n",
+   "zh": "負債",
+   "ai": [
+    [
+     "The company's indebtedness has doubled in two years.",
+     "這家公司的負債兩年內增加了一倍。"
+    ],
+    [
+     "Household indebtedness is rising in many countries.",
+     "許多國家的家庭負債正在攀升。"
+    ]
+   ]
+  }
+ ],
+ "thru": [
+  {
+   "p": "prep",
+   "zh": "穿過、直到（through 的口語拼法）",
+   "ai": [
+    [
+     "The store is open Monday thru Friday.",
+     "這家店星期一到星期五營業。"
+    ],
+    [
+     "We bought burgers at the drive-thru.",
+     "我們在得來速買了漢堡。"
+    ]
+   ]
+  }
+ ],
+ "transformational": [
+  {
+   "p": "adj",
+   "zh": "帶來重大轉變的",
+   "ai": [
+    [
+     "Studying abroad was a transformational experience for me.",
+     "出國留學對我來說是改變一生的經驗。"
+    ],
+    [
+     "The company needs a transformational leader.",
+     "這家公司需要一位能帶來變革的領導者。"
+    ]
+   ]
+  }
+ ],
+ "autographed": [
+  {
+   "p": "adj",
+   "zh": "有親筆簽名的",
+   "ai": [
+    [
+     "I won an autographed baseball from my favorite player.",
+     "我贏得了一顆我最愛的球員親筆簽名的棒球。"
+    ],
+    [
+     "She keeps an autographed copy of the novel on her desk.",
+     "她把那本作者親筆簽名的小說放在書桌上。"
+    ]
+   ]
+  }
+ ],
+ "discernment": [
+  {
+   "p": "n",
+   "zh": "洞察力、鑑別力",
+   "ai": [
+    [
+     "Choosing good friends requires discernment.",
+     "選擇好朋友需要洞察力。"
+    ],
+    [
+     "She showed great discernment in art.",
+     "她對藝術展現出很高的鑑賞力。"
+    ]
+   ]
+  }
+ ],
+ "unsupervised": [
+  {
+   "p": "adj",
+   "zh": "無人監督的",
+   "ai": [
+    [
+     "Never leave young children unsupervised near water.",
+     "絕對不要讓幼兒在水邊無人看管。"
+    ],
+    [
+     "Unsupervised learning finds patterns in data without labels.",
+     "非監督式學習能在沒有標籤的資料中找出模式。"
+    ]
+   ]
+  }
+ ],
+ "cohesiveness": [
+  {
+   "p": "n",
+   "zh": "凝聚力",
+   "ai": [
+    [
+     "Team sports can build group cohesiveness.",
+     "團隊運動能培養團體凝聚力。"
+    ],
+    [
+     "The band lost its cohesiveness after the singer left.",
+     "主唱離開後，樂團就失去了凝聚力。"
+    ]
+   ]
+  }
+ ],
+ "dampness": [
+  {
+   "p": "n",
+   "zh": "潮濕",
+   "ai": [
+    [
+     "The dampness in the basement ruined my books.",
+     "地下室的濕氣毀了我的書。"
+    ],
+    [
+     "Dampness can cause mold on the walls.",
+     "潮濕會讓牆壁發霉。"
+    ]
+   ]
+  }
+ ],
+ "unbeknownst": [
+  {
+   "p": "adv",
+   "zh": "在…不知情下（unbeknownst to）",
+   "ai": [
+    [
+     "Unbeknownst to me, my friends had planned a party.",
+     "我完全不知道朋友們已經策劃了一場派對。"
+    ],
+    [
+     "Unbeknownst to his wife, he had lost his job.",
+     "他失業了，而太太並不知情。"
+    ]
+   ]
+  }
+ ],
+ "stoned": [
+  {
+   "p": "adj",
+   "zh": "嗑藥後茫茫然的",
+   "ai": [
+    [
+     "He was too stoned to answer the question.",
+     "他嗑藥嗑到茫，連問題都答不出來。"
+    ],
+    [
+     "Driving while stoned is very dangerous.",
+     "吸大麻後開車非常危險。"
+    ]
+   ]
+  }
+ ],
+ "neuroscientist": [
+  {
+   "p": "n",
+   "zh": "神經科學家",
+   "ai": [
+    [
+     "Neuroscientists are studying how memory works.",
+     "神經科學家正在研究記憶如何運作。"
+    ],
+    [
+     "The neuroscientist explained why we dream.",
+     "那位神經科學家解釋了我們為什麼會作夢。"
+    ]
+   ]
+  }
+ ],
+ "gulag": [
+  {
+   "p": "n",
+   "zh": "古拉格（蘇聯勞改營）",
+   "ai": [
+    [
+     "Millions of people were sent to the gulag.",
+     "數百萬人被送進古拉格勞改營。"
+    ],
+    [
+     "He wrote a book about his years in a gulag.",
+     "他寫了一本書，描述自己在勞改營的歲月。"
+    ]
+   ]
+  }
+ ],
+ "unsigned": [
+  {
+   "p": "adj",
+   "zh": "未簽名的",
+   "ai": [
+    [
+     "She received an unsigned letter yesterday.",
+     "她昨天收到一封沒有署名的信。"
+    ],
+    [
+     "The bank returned the unsigned check.",
+     "銀行退回了那張未簽名的支票。"
+    ]
+   ]
+  }
+ ],
+ "unrecorded": [
+  {
+   "p": "adj",
+   "zh": "未記錄的",
+   "ai": [
+    [
+     "Many accidents at work go unrecorded.",
+     "許多職場意外都沒有留下紀錄。"
+    ],
+    [
+     "The old song was unrecorded until 1950.",
+     "那首老歌直到 1950 年才有人錄下來。"
+    ]
+   ]
+  }
+ ],
+ "misinterpretation": [
+  {
+   "p": "n",
+   "zh": "誤解、錯誤詮釋",
+   "ai": [
+    [
+     "Short messages are open to misinterpretation.",
+     "簡短的訊息很容易遭人誤解。"
+    ],
+    [
+     "The mistake was due to a misinterpretation of the data.",
+     "這個錯誤是因為錯誤解讀資料造成的。"
+    ]
+   ]
+  }
+ ],
+ "subtype": [
+  {
+   "p": "n",
+   "zh": "亞型、子類型",
+   "ai": [
+    [
+     "This flu subtype spreads quickly among birds.",
+     "這種流感亞型在鳥類之間傳播很快。"
+    ],
+    [
+     "There are several subtypes of the disease.",
+     "這種疾病有好幾個亞型。"
+    ]
+   ]
+  }
+ ],
+ "sulfide": [
+  {
+   "p": "n",
+   "zh": "硫化物",
+   "ai": [
+    [
+     "Hydrogen sulfide smells like rotten eggs.",
+     "硫化氫聞起來像臭掉的蛋。"
+    ],
+    [
+     "The rock contains iron sulfide.",
+     "這塊岩石含有硫化鐵。"
+    ]
+   ]
+  }
+ ],
+ "booby": [
+  {
+   "p": "n",
+   "zh": "笨蛋（booby prize 安慰獎；booby trap 詭雷、惡作劇陷阱）",
+   "ai": [
+    [
+     "The soldiers found a booby trap behind the door.",
+     "士兵在門後發現了一個詭雷。"
+    ],
+    [
+     "He came in last and won the booby prize.",
+     "他得了最後一名，拿到安慰獎。"
+    ]
+   ]
+  }
+ ],
+ "spacer": [
+  {
+   "p": "n",
+   "zh": "墊片、間隔物",
+   "ai": [
+    [
+     "Put a spacer between the two boards.",
+     "在兩塊板子之間放一個墊片。"
+    ],
+    [
+     "Tile spacers help keep the lines straight.",
+     "磁磚間隔器能讓縫隙保持筆直。"
+    ]
+   ]
+  }
+ ],
+ "shag": [
+  {
+   "p": "n",
+   "zh": "粗毛（shag carpet 長毛地毯）",
+   "ai": [
+    [
+     "The living room has a thick shag carpet.",
+     "客廳鋪著厚厚的長毛地毯。"
+    ],
+    [
+     "Shag rugs are soft but hard to clean.",
+     "長毛地墊很軟，但不好清理。"
+    ]
+   ]
+  }
+ ],
+ "bozo": [
+  {
+   "p": "n",
+   "zh": "笨蛋、蠢蛋（口語）",
+   "ai": [
+    [
+     "Some bozo parked in front of our gate.",
+     "不知哪個笨蛋把車停在我們大門口。"
+    ],
+    [
+     "Don't listen to those bozos.",
+     "別理那些蠢蛋。"
+    ]
+   ]
+  }
+ ],
+ "castrate": [
+  {
+   "p": "v",
+   "zh": "閹割",
+   "ai": [
+    [
+     "The farmer castrated the young bulls.",
+     "農夫把那些小公牛閹了。"
+    ],
+    [
+     "The vet castrated the male cat to stop it from fighting.",
+     "獸醫替那隻公貓結紮，讓牠不再打架。"
+    ]
+   ]
+  }
+ ],
+ "threesome": [
+  {
+   "p": "n",
+   "zh": "三人一組",
+   "ai": [
+    [
+     "We played golf as a threesome.",
+     "我們三個人一組打高爾夫球。"
+    ],
+    [
+     "The threesome traveled around Europe together.",
+     "他們三人結伴遊歷歐洲。"
+    ]
+   ]
+  }
+ ],
+ "stent": [
+  {
+   "p": "n",
+   "zh": "（血管）支架",
+   "ai": [
+    [
+     "The doctor put a stent in his heart artery.",
+     "醫生在他的心臟動脈裡裝了支架。"
+    ],
+    [
+     "He went home two days after getting a stent.",
+     "他裝了支架後兩天就出院回家。"
+    ]
+   ]
+  }
+ ],
+ "colloquial": [
+  {
+   "p": "adj",
+   "zh": "口語的",
+   "ai": [
+    [
+     "\"Kids\" is a colloquial word for children.",
+     "「Kids」是「children」的口語說法。"
+    ],
+    [
+     "Her writing style is colloquial and easy to read.",
+     "她的文風口語化，讀起來很輕鬆。"
+    ]
+   ]
+  }
+ ],
+ "exogenous": [
+  {
+   "p": "adj",
+   "zh": "外生的、外來的",
+   "ai": [
+    [
+     "The model treats oil prices as an exogenous factor.",
+     "這個模型把油價視為外生因素。"
+    ],
+    [
+     "Exogenous hormones can affect the body.",
+     "外源性荷爾蒙可能影響身體。"
+    ]
+   ]
+  }
+ ],
+ "crossbow": [
+  {
+   "p": "n",
+   "zh": "十字弓、弩",
+   "ai": [
+    [
+     "The hunter aimed his crossbow at the deer.",
+     "獵人用十字弓瞄準那隻鹿。"
+    ],
+    [
+     "Crossbows were common weapons in the Middle Ages.",
+     "弩是中世紀常見的武器。"
+    ]
+   ]
+  }
+ ],
+ "assiduous": [
+  {
+   "p": "adj",
+   "zh": "勤勉的、孜孜不倦的",
+   "ai": [
+    [
+     "She was an assiduous student who never missed a class.",
+     "她是個從不缺課的勤奮學生。"
+    ],
+    [
+     "His assiduous research led to a great discovery.",
+     "他孜孜不倦的研究帶來了重大發現。"
+    ]
+   ]
+  }
+ ],
+ "backcourt": [
+  {
+   "p": "n",
+   "zh": "（球場的）後場",
+   "ai": [
+    [
+     "The player hit the ball from the backcourt.",
+     "那名球員從後場擊球。"
+    ],
+    [
+     "The team has two strong guards in the backcourt.",
+     "這支球隊的後場有兩名強力後衛。"
+    ]
+   ]
+  }
+ ],
+ "admired": [
+  {
+   "p": "adj",
+   "zh": "受人欽佩的",
+   "ai": [
+    [
+     "She is one of the most admired women in the country.",
+     "她是全國最受敬佩的女性之一。"
+    ],
+    [
+     "He was a much admired teacher.",
+     "他是一位備受景仰的老師。"
+    ]
+   ]
+  },
+  {
+   "p": "v",
+   "zh": "欣賞、欽佩（admire 的過去式、過去分詞）",
+   "ai": [
+    [
+     "We stopped and admired the view.",
+     "我們停下來欣賞風景。"
+    ],
+    [
+     "Everyone admired her courage.",
+     "大家都很欽佩她的勇氣。"
+    ]
+   ]
+  }
+ ],
+ "paternalism": [
+  {
+   "p": "n",
+   "zh": "家長式作風",
+   "ai": [
+    [
+     "Workers complained about the paternalism of the company.",
+     "員工抱怨公司的家長式作風。"
+    ],
+    [
+     "Some people see the smoking ban as paternalism.",
+     "有些人認為禁菸令是政府管太多的家長作風。"
+    ]
+   ]
+  }
+ ],
+ "whinge": [
+  {
+   "p": "v",
+   "zh": "發牢騷、抱怨（英式口語）",
+   "ai": [
+    [
+     "Stop whinging and finish your homework.",
+     "別再抱怨了，快把功課寫完。"
+    ],
+    [
+     "He's always whinging about the weather.",
+     "他老是在抱怨天氣。"
+    ]
+   ]
+  }
+ ],
+ "progesterone": [
+  {
+   "p": "n",
+   "zh": "黃體素",
+   "ai": [
+    [
+     "Progesterone levels rise during pregnancy.",
+     "懷孕期間黃體素濃度會上升。"
+    ],
+    [
+     "The doctor checked her progesterone level.",
+     "醫生檢查了她的黃體素濃度。"
+    ]
+   ]
+  }
+ ],
+ "unkindly": [
+  {
+   "p": "adv",
+   "zh": "不友善地、刻薄地",
+   "ai": [
+    [
+     "He spoke unkindly to the new student.",
+     "他對新同學說話很不友善。"
+    ],
+    [
+     "The newspapers treated the actress unkindly.",
+     "報紙對那位女演員很刻薄。"
+    ]
+   ]
+  }
+ ],
+ "starved": [
+  {
+   "p": "adj",
+   "zh": "餓壞了（I'm starved）",
+   "ai": [
+    [
+     "I'm starved! What's for dinner?",
+     "我餓死了！晚餐吃什麼？"
+    ],
+    [
+     "The kids were starved after swimming all day.",
+     "孩子們游了一整天泳，都餓壞了。"
+    ]
+   ]
+  },
+  {
+   "p": "adj",
+   "zh": "極度缺乏…的（starved of）",
+   "ai": [
+    [
+     "The child was starved of love and attention.",
+     "那個孩子極度缺乏關愛。"
+    ],
+    [
+     "Small schools are often starved of funds.",
+     "小型學校往往極度缺乏經費。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "rueful": [
+  {
+   "p": "adj",
+   "zh": "懊悔的、苦笑的",
+   "ai": [
+    [
+     "He gave a rueful smile and admitted his mistake.",
+     "他苦笑了一下，承認自己的錯誤。"
+    ],
+    [
+     "\"I should have listened to you,\" she said with a rueful look.",
+     "「我早該聽你的。」她一臉懊悔地說。"
+    ]
+   ]
+  }
+ ],
+ "verbalize": [
+  {
+   "p": "v",
+   "zh": "用言語表達",
+   "ai": [
+    [
+     "Young children cannot always verbalize their feelings.",
+     "幼兒不一定能用言語表達自己的感受。"
+    ],
+    [
+     "She found it hard to verbalize what was wrong.",
+     "她很難說清楚到底哪裡不對勁。"
+    ]
+   ]
+  }
+ ],
+ "mechanisation": [
+  {
+   "p": "n",
+   "zh": "機械化（英式拼法）",
+   "ai": [
+    [
+     "Mechanisation changed farming forever.",
+     "機械化永遠改變了農業。"
+    ],
+    [
+     "Many workers lost their jobs because of mechanisation.",
+     "許多工人因為機械化而失去工作。"
+    ]
+   ]
+  }
+ ],
+ "laze": [
+  {
+   "p": "v",
+   "zh": "懶散度日、放鬆",
+   "ai": [
+    [
+     "We spent the whole day lazing on the beach.",
+     "我們一整天都懶洋洋地躺在沙灘上。"
+    ],
+    [
+     "I just want to laze around at home this weekend.",
+     "這個週末我只想在家耍廢。"
+    ]
+   ]
+  }
+ ],
+ "bangle": [
+  {
+   "p": "n",
+   "zh": "手鐲",
+   "ai": [
+    [
+     "She wore a gold bangle on her left arm.",
+     "她左手戴著一只金手鐲。"
+    ],
+    [
+     "The bangles on her wrist made a soft sound.",
+     "她手腕上的手鐲發出輕柔的聲響。"
+    ]
+   ]
+  }
+ ],
+ "indigestible": [
+  {
+   "p": "adj",
+   "zh": "難消化的",
+   "ai": [
+    [
+     "Raw beans are indigestible for most people.",
+     "生豆子對大多數人來說很難消化。"
+    ],
+    [
+     "The outer part of the seed is indigestible.",
+     "這種種子的外層無法消化。"
+    ]
+   ]
+  },
+  {
+   "p": "adj",
+   "zh": "（資訊）難以理解的",
+   "ai": [
+    [
+     "The report is full of indigestible statistics.",
+     "這份報告充滿難以消化的統計數字。"
+    ],
+    [
+     "He turned indigestible facts into a fun story.",
+     "他把難懂的事實變成了有趣的故事。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "spiced": [
+  {
+   "p": "adj",
+   "zh": "加了香料的",
+   "ai": [
+    [
+     "I love a cup of spiced tea in winter.",
+     "我冬天很愛喝一杯香料茶。"
+    ],
+    [
+     "The meat was lightly spiced and grilled.",
+     "那塊肉稍微用香料調味後拿去烤。"
+    ]
+   ]
+  }
+ ],
+ "reprise": [
+  {
+   "p": "n",
+   "zh": "（音樂、表演的）重現、再現",
+   "ai": [
+    [
+     "The show ended with a reprise of the opening song.",
+     "表演以再次演唱開場曲作結。"
+    ],
+    [
+     "Fans want a reprise of his role in the new film.",
+     "粉絲希望他在新片中再次飾演那個角色。"
+    ]
+   ]
+  },
+  {
+   "p": "v",
+   "zh": "重演、再次飾演",
+   "ai": [
+    [
+     "She will reprise her role in the sequel.",
+     "她將在續集中再次飾演同一角色。"
+    ],
+    [
+     "The band reprised its most famous song at the end.",
+     "樂團在最後再次演奏了他們最有名的歌。"
+    ]
+   ]
+  }
+ ],
+ "lakefront": [
+  {
+   "p": "n",
+   "zh": "湖畔、湖邊地區",
+   "ai": [
+    [
+     "They bought a small house on the lakefront.",
+     "他們在湖邊買了一間小房子。"
+    ],
+    [
+     "Many restaurants line the lakefront.",
+     "湖畔開了一整排餐廳。"
+    ]
+   ]
+  }
+ ],
+ "prance": [
+  {
+   "p": "v",
+   "zh": "昂首闊步、（馬）騰躍",
+   "ai": [
+    [
+     "The horses pranced around the ring.",
+     "馬兒在場內騰躍繞行。"
+    ],
+    [
+     "He pranced across the stage in a gold jacket.",
+     "他穿著金色外套在舞台上昂首闊步。"
+    ]
+   ]
+  }
+ ],
+ "servo": [
+  {
+   "p": "n",
+   "zh": "伺服馬達、伺服系統",
+   "ai": [
+    [
+     "A servo controls the robot's arm.",
+     "機器人的手臂由一顆伺服馬達控制。"
+    ],
+    [
+     "The servo stopped working after the crash.",
+     "那顆伺服馬達在撞擊後就不動了。"
+    ]
+   ]
+  }
+ ],
+ "mongoose": [
+  {
+   "p": "n",
+   "zh": "貓鼬、獴",
+   "ai": [
+    [
+     "The mongoose killed the snake in seconds.",
+     "那隻獴幾秒內就殺死了蛇。"
+    ],
+    [
+     "Mongooses are quick enough to fight snakes.",
+     "獴的動作快到足以和蛇搏鬥。"
+    ]
+   ]
+  }
+ ],
+ "lcd": [
+  {
+   "p": "n",
+   "zh": "液晶顯示器",
+   "ai": [
+    [
+     "The clock has a small LCD on the front.",
+     "那個時鐘正面有個小型液晶螢幕。"
+    ],
+    [
+     "This LCD uses less power than the old screen.",
+     "這台液晶顯示器比舊螢幕省電。"
+    ]
+   ]
+  }
+ ],
+ "cpu": [
+  {
+   "p": "n",
+   "zh": "中央處理器",
+   "ai": [
+    [
+     "The CPU is the brain of a computer.",
+     "中央處理器就是電腦的大腦。"
+    ],
+    [
+     "This laptop has a faster CPU than mine.",
+     "這台筆電的處理器比我的快。"
+    ]
+   ]
+  }
+ ],
+ "diy": [
+  {
+   "p": "n",
+   "zh": "自己動手做",
+   "ai": [
+    [
+     "My father enjoys DIY on weekends.",
+     "我爸爸喜歡在週末自己動手修修做做。"
+    ],
+    [
+     "This bookshelf was a DIY project.",
+     "這個書架是我自己動手做的。"
+    ]
+   ]
+  }
+ ],
+ "icu": [
+  {
+   "p": "n",
+   "zh": "加護病房",
+   "ai": [
+    [
+     "He spent three days in the ICU after the accident.",
+     "車禍後他在加護病房住了三天。"
+    ],
+    [
+     "Only two visitors are allowed in the ICU at a time.",
+     "加護病房一次只開放兩名訪客。"
+    ]
+   ]
+  }
+ ],
+ "fbi": [
+  {
+   "p": "n",
+   "zh": "美國聯邦調查局",
+   "ai": [
+    [
+     "The FBI is investigating the bank robbery.",
+     "聯邦調查局正在調查那起銀行搶案。"
+    ],
+    [
+     "She worked for the FBI for twenty years.",
+     "她在聯邦調查局工作了二十年。"
+    ]
+   ]
+  }
+ ],
+ "cia": [
+  {
+   "p": "n",
+   "zh": "美國中央情報局",
+   "ai": [
+    [
+     "The book tells the story of a former CIA agent.",
+     "這本書講述一名前中情局探員的故事。"
+    ],
+    [
+     "The CIA refused to comment on the report.",
+     "中情局拒絕對這份報告發表評論。"
+    ]
+   ]
+  }
+ ],
+ "gmt": [
+  {
+   "p": "n",
+   "zh": "格林威治標準時間",
+   "ai": [
+    [
+     "Taiwan is eight hours ahead of GMT.",
+     "台灣時間比格林威治標準時間快八小時。"
+    ],
+    [
+     "The match starts at 1900 GMT.",
+     "比賽在格林威治標準時間晚上七點開始。"
+    ]
+   ]
+  }
+ ],
+ "phd": [
+  {
+   "p": "n",
+   "zh": "博士學位",
+   "ai": [
+    [
+     "She has a PhD in chemistry.",
+     "她有化學博士學位。"
+    ],
+    [
+     "It took him five years to finish his PhD.",
+     "他花了五年才念完博士。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "rna": [
+  {
+   "p": "n",
+   "zh": "核糖核酸",
+   "ai": [
+    [
+     "RNA carries instructions from DNA.",
+     "RNA 負責傳遞來自 DNA 的指令。"
+    ],
+    [
+     "Some viruses store their genes as RNA.",
+     "有些病毒以 RNA 的形式儲存基因。"
+    ]
+   ]
+  }
+ ],
+ "damned": [
+  {
+   "p": "adj",
+   "zh": "該死的、可惡的（粗話）",
+   "ai": [
+    [
+     "I can't open this damned door!",
+     "我打不開這扇該死的門！"
+    ],
+    [
+     "That damned dog barked all night.",
+     "那隻可惡的狗叫了一整晚。"
+    ]
+   ]
+  }
+ ],
+ "suicidal": [
+  {
+   "p": "adj",
+   "zh": "極度危險的、自取滅亡的",
+   "ai": [
+    [
+     "Cutting prices now would be suicidal for the company.",
+     "現在降價對公司來說等於自取滅亡。"
+    ],
+    [
+     "It is suicidal to drive that fast in the fog.",
+     "在霧中開那麼快簡直是找死。"
+    ]
+   ],
+   "src": "app"
+  }
+ ],
+ "thou": [
+  {
+   "p": "pron",
+   "zh": "你（古語）",
+   "ai": [
+    [
+     "\"Thou art my friend\" means \"you are my friend.\"",
+     "「Thou art my friend」的意思是「你是我的朋友」。"
+    ],
+    [
+     "\"Thou shalt not steal\" is a line from the Bible.",
+     "「Thou shalt not steal」（不可偷盜）是聖經裡的句子。"
+    ]
+   ]
+  }
+ ],
+ "thy": [
+  {
+   "p": "pron",
+   "zh": "你的（古語，等於 your）",
+   "ai": [
+    [
+     "\"Love thy neighbor\" is a famous saying.",
+     "「Love thy neighbor」（愛你的鄰居）是一句名言。"
+    ],
+    [
+     "The knight said, \"I will follow thy command.\"",
+     "騎士說：「我必遵從你的命令。」"
+    ]
+   ]
+  }
+ ],
+ "usa": [
+  {
+   "p": "n",
+   "zh": "美國",
+   "ai": [
+    [
+     "This jacket was made in the USA.",
+     "這件外套是美國製的。"
+    ],
+    [
+     "He moved to the USA when he was ten.",
+     "他十歲時搬到美國。"
+    ]
+   ]
+  }
+ ],
+ "jew": [
+  {
+   "p": "n",
+   "zh": "猶太人、猶太教徒",
+   "ai": [
+    [
+     "Many Jews celebrate Hanukkah in December.",
+     "許多猶太人在十二月慶祝光明節。"
+    ],
+    [
+     "Einstein was a Jew who was born in Germany.",
+     "愛因斯坦是出生於德國的猶太人。"
+    ]
+   ]
+  }
+ ],
+ "christ": [
+  {
+   "p": "n",
+   "zh": "基督",
+   "ai": [
+    [
+     "Christians believe that Christ died for them.",
+     "基督徒相信基督為他們而死。"
+    ],
+    [
+     "The painting shows the birth of Christ.",
+     "這幅畫描繪了基督的誕生。"
+    ]
+   ]
+  }
+ ]
+}
