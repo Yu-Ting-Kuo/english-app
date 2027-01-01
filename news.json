@@ -4,18 +4,32 @@
   "retentionDays": 7,
   "articles": [
     {
-      "id": "httpsnewsunorgenstory2026121169090",
-      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-      "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
-      "url": "https://news.un.org/en/story/2026/12/1169090",
+      "id": "httpsnewsunorgenstory2026121169098",
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+      "url": "https://news.un.org/en/story/2026/12/1169098",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "vocabulary": [
+        "displacement",
+        "coordination",
+        "humanitarian",
+        "withdrawal"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/24-03-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg"
+    },
+    {
+      "id": "httpsnewsunorgenstory2026121169091",
+      "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+      "summary": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
+      "url": "https://news.un.org/en/story/2026/12/1169091",
       "publishedAt": "2026-12-30T12:00:00Z",
       "vocabulary": [
-        "outbreak",
-        "virus",
-        "health",
-        "confirmed"
+        "wreath",
+        "fallen",
+        "farewell",
+        "tenure"
       ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNFPA-DR-Congo.jpg/image560x340cropped.jpg"
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/30-12-2026_UN-Photo_Guterres.jpg/image560x340cropped.jpg"
     },
     {
       "id": "httpsnewsunorgenstory2026121169087",
@@ -84,20 +98,6 @@
         "peace"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNNews_Gaza_Christmas_Eve_03.jpg/image560x340cropped.jpg"
-    },
-    {
-      "id": "httpsnewsunorgenstory2026121169073",
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-      "url": "https://news.un.org/en/story/2026/12/1169073",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "vocabulary": [
-        "permanent",
-        "chief",
-        "resident",
-        "status"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-06-2021-Somali-Maine-05.jpg/image560x340cropped.jpg"
     }
   ]
 }
